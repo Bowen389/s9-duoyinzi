@@ -1,16 +1,11 @@
 {
   "purpose": "S9 independent post-close recovery",
   "market_date": "2026-11-30",
-  "requested_at": "2026-11-30T17:37:35+08:00",
+  "requested_at": "2026-11-30T18:39:25+08:00",
   "missing_strategies": [
-    "champion",
-    "balanced",
-    "runner",
-    "original",
-    "wild",
     "B0",
     "K3",
     "K5"
   ],
-  "reason": "Report asof is today and generated_at is 17:01 Beijing; all eight accounts last_settled today. All eight signals remain data_error: stock coverage 1266/1600; ETF history coverage 1614/1754 eligible records. Latest main daily.yml run 46384331375 completed with scan failure; no queued or running scan."
+  "reason": "Report asof is today and generated_at is 17:41 Beijing; all eight accounts last_settled today. Five stock signals are current and status=ok. ETF B0/K3/K5 remain status=data_error: ETF core/defensive data missing: 000066. Latest main daily.yml run 46392306614 completed with scan failure; no queued or running scan. Recovery guard should retain completed stock family and recover only unfinished ETF family."
 }
