@@ -1,8 +1,160 @@
 {
   "strategy": "balanced",
-  "status": "data_error",
+  "label": "稳健配置",
+  "status": "ok",
   "asof": "2026-11-30",
   "exec_day": "2026-12-01",
-  "error": "stock coverage 1266/1600",
-  "picks": []
+  "gate_on": true,
+  "picks": [
+    {
+      "code": "300339",
+      "name": "润和软件",
+      "score": 20.61962282760147,
+      "ref_close": 41.63
+    },
+    {
+      "code": "000034",
+      "name": "神州数码",
+      "score": 14.488498296593582,
+      "ref_close": 23.49
+    },
+    {
+      "code": "600839",
+      "name": "四川长虹",
+      "score": 13.229261498977174,
+      "ref_close": 7.29
+    },
+    {
+      "code": "002025",
+      "name": "航天电器",
+      "score": 11.675607284475156,
+      "ref_close": 60.79
+    },
+    {
+      "code": "300567",
+      "name": "精测电子",
+      "score": 10.908314744311308,
+      "ref_close": 120.53
+    },
+    {
+      "code": "688048",
+      "name": "长光华芯",
+      "score": 10.821264507834595,
+      "ref_close": 150.76
+    },
+    {
+      "code": "002436",
+      "name": "兴森科技",
+      "score": 10.607088209949653,
+      "ref_close": 29.05
+    },
+    {
+      "code": "688809",
+      "name": "强一股份",
+      "score": 10.452421876195219,
+      "ref_close": 298.24
+    },
+    {
+      "code": "688195",
+      "name": "腾景科技",
+      "score": 10.27855623695294,
+      "ref_close": 122.81
+    },
+    {
+      "code": "002837",
+      "name": "英维克",
+      "score": 10.27257847191312,
+      "ref_close": 37.0
+    },
+    {
+      "code": "603236",
+      "name": "移远通信",
+      "score": 10.171443858485897,
+      "ref_close": 94.22
+    },
+    {
+      "code": "000158",
+      "name": "常山北明",
+      "score": 10.0843863129876,
+      "ref_close": 16.8
+    },
+    {
+      "code": "000988",
+      "name": "华工科技",
+      "score": 10.04019547743312,
+      "ref_close": 70.97
+    },
+    {
+      "code": "002484",
+      "name": "江海股份",
+      "score": 9.999093524509076,
+      "ref_close": 34.32
+    },
+    {
+      "code": "600410",
+      "name": "华胜天成",
+      "score": 9.815871328748536,
+      "ref_close": 22.99
+    },
+    {
+      "code": "600236",
+      "name": "桂冠电力",
+      "score": 9.555009045169854,
+      "ref_close": 9.85
+    },
+    {
+      "code": "688820",
+      "name": "盛合晶微",
+      "score": 9.359106543261186,
+      "ref_close": 145.58
+    },
+    {
+      "code": "605358",
+      "name": "立昂微",
+      "score": 9.2602808556639,
+      "ref_close": 29.78
+    },
+    {
+      "code": "600536",
+      "name": "中国软件",
+      "score": 8.71031454459193,
+      "ref_close": 28.79
+    },
+    {
+      "code": "688629",
+      "name": "华丰科技",
+      "score": 8.152598072555442,
+      "ref_close": 133.2
+    }
+  ],
+  "config": {
+    "hold": 3,
+    "top_n": 20,
+    "sell_at": "close",
+    "gate": "ma20",
+    "windows": {
+      "vol_ma": 5,
+      "to_window": 20,
+      "pos_window": 120
+    },
+    "weights": {
+      "theme_mom5": 1.0,
+      "theme_zt": 0.0,
+      "theme_rank": -0.5,
+      "theme_rs": 0.5,
+      "zt_premium": -0.5
+    },
+    "label": "稳健配置"
+  },
+  "coverage": {
+    "loaded": 1600,
+    "expected": 1600,
+    "inactive_errors": {},
+    "vendors": [
+      "Eastmoney",
+      "Tencent rich kline"
+    ],
+    "board_catalog_asof": "2026-11-27"
+  },
+  "live_patch": "causal turnover expanding bounds; constant premium contributes zero; no stale-date fallback"
 }

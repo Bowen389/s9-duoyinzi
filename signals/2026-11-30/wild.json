@@ -1,8 +1,52 @@
 {
   "strategy": "wild",
-  "status": "data_error",
+  "label": "狂暴配置",
+  "status": "ok",
   "asof": "2026-11-30",
   "exec_day": "2026-12-01",
-  "error": "stock coverage 1266/1600",
-  "picks": []
+  "gate_on": false,
+  "picks": [
+    {
+      "code": "300339",
+      "name": "润和软件",
+      "score": 22.717734912028792,
+      "ref_close": 41.63
+    },
+    {
+      "code": "000034",
+      "name": "神州数码",
+      "score": 16.1340155433288,
+      "ref_close": 23.49
+    }
+  ],
+  "config": {
+    "hold": 1,
+    "top_n": 2,
+    "sell_at": "close",
+    "gate": "ma120",
+    "windows": {
+      "vol_ma": 3,
+      "to_window": 20,
+      "pos_window": 60
+    },
+    "weights": {
+      "theme_mom5": 1.0,
+      "theme_zt": 1.0,
+      "theme_rank": -0.5,
+      "theme_rs": 0.5,
+      "zt_premium": -0.5
+    },
+    "label": "狂暴配置"
+  },
+  "coverage": {
+    "loaded": 1600,
+    "expected": 1600,
+    "inactive_errors": {},
+    "vendors": [
+      "Eastmoney",
+      "Tencent rich kline"
+    ],
+    "board_catalog_asof": "2026-11-27"
+  },
+  "live_patch": "causal turnover expanding bounds; constant premium contributes zero; no stale-date fallback"
 }
