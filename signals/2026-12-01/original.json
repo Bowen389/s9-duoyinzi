@@ -1,8 +1,159 @@
 {
   "strategy": "original",
-  "status": "data_error",
+  "label": "原版配置",
+  "status": "ok",
   "asof": "2026-12-01",
   "exec_day": "2026-12-02",
-  "error": "stock coverage 966/1600",
-  "picks": []
+  "gate_on": true,
+  "picks": [
+    {
+      "code": "002261",
+      "name": "拓维信息",
+      "score": 14.38151774891806,
+      "ref_close": 27.91
+    },
+    {
+      "code": "600410",
+      "name": "华胜天成",
+      "score": 13.086458171529477,
+      "ref_close": 23.8
+    },
+    {
+      "code": "000034",
+      "name": "神州数码",
+      "score": 12.994589548275085,
+      "ref_close": 23.79
+    },
+    {
+      "code": "002281",
+      "name": "光迅科技",
+      "score": 12.854535443665307,
+      "ref_close": 105.34
+    },
+    {
+      "code": "000158",
+      "name": "常山北明",
+      "score": 12.1665638863199,
+      "ref_close": 18.48
+    },
+    {
+      "code": "002436",
+      "name": "兴森科技",
+      "score": 10.677289151830479,
+      "ref_close": 30.53
+    },
+    {
+      "code": "603186",
+      "name": "华正新材",
+      "score": 10.604197301458253,
+      "ref_close": 151.56
+    },
+    {
+      "code": "000636",
+      "name": "风华高科",
+      "score": 10.122830576022892,
+      "ref_close": 34.19
+    },
+    {
+      "code": "300454",
+      "name": "深信服",
+      "score": 10.103997732726807,
+      "ref_close": 125.84
+    },
+    {
+      "code": "688828",
+      "name": "国仪公司",
+      "score": 10.049095822770584,
+      "ref_close": 67.6
+    },
+    {
+      "code": "688826",
+      "name": "频准激光",
+      "score": 9.025085348045913,
+      "ref_close": 566.01
+    },
+    {
+      "code": "603236",
+      "name": "移远通信",
+      "score": 8.944161449795494,
+      "ref_close": 94.5
+    },
+    {
+      "code": "002222",
+      "name": "福晶科技",
+      "score": 8.740791317518006,
+      "ref_close": 55.9
+    },
+    {
+      "code": "600111",
+      "name": "北方稀土",
+      "score": 8.307607124310334,
+      "ref_close": 35.83
+    },
+    {
+      "code": "000062",
+      "name": "深圳华强",
+      "score": 8.264414930763609,
+      "ref_close": 21.56
+    },
+    {
+      "code": "000831",
+      "name": "中国稀土",
+      "score": 8.194605989959426,
+      "ref_close": 43.49
+    },
+    {
+      "code": "688180",
+      "name": "君实生物",
+      "score": 7.754342632400297,
+      "ref_close": 27.16
+    },
+    {
+      "code": "000002",
+      "name": "万 科Ａ",
+      "score": 7.622246083535366,
+      "ref_close": 3.15
+    },
+    {
+      "code": "300339",
+      "name": "润和软件",
+      "score": 7.309820549097863,
+      "ref_close": 39.71
+    },
+    {
+      "code": "601360",
+      "name": "三六零",
+      "score": 7.3028050572855605,
+      "ref_close": 7.84
+    }
+  ],
+  "config": {
+    "hold": 3,
+    "top_n": 20,
+    "sell_at": "open",
+    "gate": "ma20",
+    "windows": {
+      "vol_ma": 5,
+      "to_window": 20,
+      "pos_window": 120
+    },
+    "weights": {
+      "theme_mom5": 1.0,
+      "theme_zt": 0.0,
+      "theme_rank": -0.5,
+      "theme_rs": 0.5,
+      "zt_premium": -0.5
+    },
+    "label": "原版配置"
+  },
+  "coverage": {
+    "loaded": 1600,
+    "expected": 1600,
+    "inactive_errors": {},
+    "vendors": [
+      "Tencent rich kline"
+    ],
+    "board_catalog_asof": "2026-11-27"
+  },
+  "live_patch": "causal turnover expanding bounds; constant premium contributes zero; no stale-date fallback"
 }
