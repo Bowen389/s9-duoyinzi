@@ -10,7 +10,7 @@
       "entry": "2026-11-12",
       "entry_px": 135.947184,
       "cost": 13599.7184,
-      "mark": 136.026,
+      "mark": 136.261,
       "due": null,
       "sell_at": null
     },
@@ -20,12 +20,12 @@
       "entry": "2026-11-12",
       "entry_px": 114.157,
       "cost": 11420.699999999999,
-      "mark": 114.217,
+      "mark": 114.226,
       "due": null,
       "sell_at": null
     }
   ],
-  "last_settled": "2026-11-30",
+  "last_settled": "2026-12-01",
   "trades": [
     {
       "date": "2026-11-12",
@@ -160,6 +160,14 @@
       "return_pct": 0.012938666666695298,
       "positions": 2,
       "valuation_review": false
+    },
+    {
+      "date": "2026-12-01",
+      "cash": 4979.581600000003,
+      "equity": 30028.281600000002,
+      "return_pct": 0.09427200000000635,
+      "positions": 2,
+      "valuation_review": false
     }
   ],
   "events": [
@@ -170,7 +178,7 @@
     }
   ],
   "last_exit": {},
-  "peak": 30006.181600000004,
+  "peak": 30028.281600000002,
   "corporate_review": [],
   "gold_blocked": false
 }

@@ -1,887 +1,94 @@
 {
-  "asof": "2026-11-30",
-  "generated_at": "2026-12-01 11:41:10.599984+08:00",
+  "asof": "2026-12-01",
+  "generated_at": "2026-12-01 17:03:36.331198+08:00",
   "start": "2026-11-06",
   "strategies": {
     "champion": {
       "strategy": "champion",
-      "label": "冠军配置",
-      "status": "ok",
-      "asof": "2026-11-30",
-      "exec_day": "2026-12-01",
-      "gate_on": false,
-      "picks": [
-        {
-          "code": "300339",
-          "name": "润和软件",
-          "score": 18.452789862086416,
-          "ref_close": 41.63
-        },
-        {
-          "code": "300567",
-          "name": "精测电子",
-          "score": 12.8729304393333,
-          "ref_close": 120.53
-        },
-        {
-          "code": "688195",
-          "name": "腾景科技",
-          "score": 11.80799677855468,
-          "ref_close": 122.81
-        },
-        {
-          "code": "600839",
-          "name": "四川长虹",
-          "score": 11.256064702176312,
-          "ref_close": 7.29
-        },
-        {
-          "code": "688629",
-          "name": "华丰科技",
-          "score": 10.989206062669574,
-          "ref_close": 133.2
-        },
-        {
-          "code": "300765",
-          "name": "石药创新",
-          "score": 10.987007562745859,
-          "ref_close": 37.35
-        },
-        {
-          "code": "301236",
-          "name": "软通动力",
-          "score": 10.925705276028271,
-          "ref_close": 40.48
-        },
-        {
-          "code": "600582",
-          "name": "天地科技",
-          "score": 10.398903354974902,
-          "ref_close": 5.3
-        },
-        {
-          "code": "600236",
-          "name": "桂冠电力",
-          "score": 10.08730250176463,
-          "ref_close": 9.85
-        },
-        {
-          "code": "600410",
-          "name": "华胜天成",
-          "score": 9.68510701772377,
-          "ref_close": 22.99
-        },
-        {
-          "code": "601628",
-          "name": "中国人寿",
-          "score": 9.269542356624049,
-          "ref_close": 38.3
-        },
-        {
-          "code": "688172",
-          "name": "燕东微",
-          "score": 9.070075225505768,
-          "ref_close": 44.77
-        },
-        {
-          "code": "688820",
-          "name": "盛合晶微",
-          "score": 9.032438523919867,
-          "ref_close": 145.58
-        },
-        {
-          "code": "603236",
-          "name": "移远通信",
-          "score": 8.905835044554594,
-          "ref_close": 94.22
-        },
-        {
-          "code": "688141",
-          "name": "杰华特",
-          "score": 8.830974880150844,
-          "ref_close": 79.22
-        },
-        {
-          "code": "002484",
-          "name": "江海股份",
-          "score": 8.45721740972543,
-          "ref_close": 34.32
-        },
-        {
-          "code": "002436",
-          "name": "兴森科技",
-          "score": 8.44824431172104,
-          "ref_close": 29.05
-        },
-        {
-          "code": "000034",
-          "name": "神州数码",
-          "score": 8.319994715323915,
-          "ref_close": 23.49
-        },
-        {
-          "code": "000988",
-          "name": "华工科技",
-          "score": 8.306177347756263,
-          "ref_close": 70.97
-        },
-        {
-          "code": "600176",
-          "name": "中国巨石",
-          "score": 7.832547427010398,
-          "ref_close": 31.25
-        }
-      ],
-      "config": {
-        "hold": 3,
-        "top_n": 20,
-        "sell_at": "close",
-        "gate": "ma120",
-        "windows": {
-          "vol_ma": 10,
-          "to_window": 40,
-          "pos_window": 120
-        },
-        "weights": {
-          "theme_mom5": -0.5,
-          "theme_zt": -0.5,
-          "theme_rank": -0.5,
-          "theme_rs": 2.0,
-          "zt_premium": -0.5
-        },
-        "label": "冠军配置"
-      },
-      "coverage": {
-        "loaded": 1600,
-        "expected": 1600,
-        "inactive_errors": {},
-        "vendors": [
-          "Eastmoney",
-          "Tencent rich kline"
-        ],
-        "board_catalog_asof": "2026-11-27"
-      },
-      "live_patch": "causal turnover expanding bounds; constant premium contributes zero; no stale-date fallback"
+      "status": "data_error",
+      "asof": "2026-12-01",
+      "exec_day": "2026-12-02",
+      "error": "stock coverage 966/1600",
+      "picks": []
     },
     "balanced": {
       "strategy": "balanced",
-      "label": "稳健配置",
-      "status": "ok",
-      "asof": "2026-11-30",
-      "exec_day": "2026-12-01",
-      "gate_on": true,
-      "picks": [
-        {
-          "code": "300339",
-          "name": "润和软件",
-          "score": 20.61962282760147,
-          "ref_close": 41.63
-        },
-        {
-          "code": "000034",
-          "name": "神州数码",
-          "score": 14.488498296593578,
-          "ref_close": 23.49
-        },
-        {
-          "code": "600839",
-          "name": "四川长虹",
-          "score": 13.229261498977174,
-          "ref_close": 7.29
-        },
-        {
-          "code": "002025",
-          "name": "航天电器",
-          "score": 11.675607284475156,
-          "ref_close": 60.79
-        },
-        {
-          "code": "300567",
-          "name": "精测电子",
-          "score": 10.908314744311308,
-          "ref_close": 120.53
-        },
-        {
-          "code": "688048",
-          "name": "长光华芯",
-          "score": 10.821264507834595,
-          "ref_close": 150.76
-        },
-        {
-          "code": "002436",
-          "name": "兴森科技",
-          "score": 10.607088209949653,
-          "ref_close": 29.05
-        },
-        {
-          "code": "688809",
-          "name": "强一股份",
-          "score": 10.452421876195219,
-          "ref_close": 298.24
-        },
-        {
-          "code": "688195",
-          "name": "腾景科技",
-          "score": 10.27855623695294,
-          "ref_close": 122.81
-        },
-        {
-          "code": "002837",
-          "name": "英维克",
-          "score": 10.27257847191312,
-          "ref_close": 37.0
-        },
-        {
-          "code": "603236",
-          "name": "移远通信",
-          "score": 10.171443858485897,
-          "ref_close": 94.22
-        },
-        {
-          "code": "000158",
-          "name": "常山北明",
-          "score": 10.0843863129876,
-          "ref_close": 16.8
-        },
-        {
-          "code": "000988",
-          "name": "华工科技",
-          "score": 10.04019547743312,
-          "ref_close": 70.97
-        },
-        {
-          "code": "002484",
-          "name": "江海股份",
-          "score": 9.999093524509076,
-          "ref_close": 34.32
-        },
-        {
-          "code": "600410",
-          "name": "华胜天成",
-          "score": 9.815871328748536,
-          "ref_close": 22.99
-        },
-        {
-          "code": "600236",
-          "name": "桂冠电力",
-          "score": 9.555009045169854,
-          "ref_close": 9.85
-        },
-        {
-          "code": "688820",
-          "name": "盛合晶微",
-          "score": 9.359106543261186,
-          "ref_close": 145.58
-        },
-        {
-          "code": "605358",
-          "name": "立昂微",
-          "score": 9.2602808556639,
-          "ref_close": 29.78
-        },
-        {
-          "code": "600536",
-          "name": "中国软件",
-          "score": 8.71031454459193,
-          "ref_close": 28.79
-        },
-        {
-          "code": "688629",
-          "name": "华丰科技",
-          "score": 8.152598072555442,
-          "ref_close": 133.2
-        }
-      ],
-      "config": {
-        "hold": 3,
-        "top_n": 20,
-        "sell_at": "close",
-        "gate": "ma20",
-        "windows": {
-          "vol_ma": 5,
-          "to_window": 20,
-          "pos_window": 120
-        },
-        "weights": {
-          "theme_mom5": 1.0,
-          "theme_zt": 0.0,
-          "theme_rank": -0.5,
-          "theme_rs": 0.5,
-          "zt_premium": -0.5
-        },
-        "label": "稳健配置"
-      },
-      "coverage": {
-        "loaded": 1600,
-        "expected": 1600,
-        "inactive_errors": {},
-        "vendors": [
-          "Eastmoney",
-          "Tencent rich kline"
-        ],
-        "board_catalog_asof": "2026-11-27"
-      },
-      "live_patch": "causal turnover expanding bounds; constant premium contributes zero; no stale-date fallback"
+      "status": "data_error",
+      "asof": "2026-12-01",
+      "exec_day": "2026-12-02",
+      "error": "stock coverage 966/1600",
+      "picks": []
     },
     "runner": {
       "strategy": "runner",
-      "label": "奔跑配置",
-      "status": "ok",
-      "asof": "2026-11-30",
-      "exec_day": "2026-12-01",
-      "gate_on": false,
-      "picks": [
-        {
-          "code": "300339",
-          "name": "润和软件",
-          "score": 24.744389096188872,
-          "ref_close": 41.63
-        },
-        {
-          "code": "000034",
-          "name": "神州数码",
-          "score": 15.938002287012196,
-          "ref_close": 23.49
-        },
-        {
-          "code": "300567",
-          "name": "精测电子",
-          "score": 15.166959822349792,
-          "ref_close": 120.53
-        },
-        {
-          "code": "600839",
-          "name": "四川长虹",
-          "score": 15.039497839116713,
-          "ref_close": 7.29
-        },
-        {
-          "code": "688048",
-          "name": "长光华芯",
-          "score": 14.952632644847526,
-          "ref_close": 150.76
-        },
-        {
-          "code": "688195",
-          "name": "腾景科技",
-          "score": 14.438914726679021,
-          "ref_close": 122.81
-        },
-        {
-          "code": "688809",
-          "name": "强一股份",
-          "score": 13.666089430905206,
-          "ref_close": 298.24
-        },
-        {
-          "code": "688820",
-          "name": "盛合晶微",
-          "score": 13.549505187973464,
-          "ref_close": 145.58
-        },
-        {
-          "code": "002025",
-          "name": "航天电器",
-          "score": 13.125928844472686,
-          "ref_close": 60.79
-        },
-        {
-          "code": "688629",
-          "name": "华丰科技",
-          "score": 12.185208461347646,
-          "ref_close": 133.2
-        },
-        {
-          "code": "002837",
-          "name": "英维克",
-          "score": 12.081270650761155,
-          "ref_close": 37.0
-        },
-        {
-          "code": "688409",
-          "name": "富创精密",
-          "score": 12.013396641419188,
-          "ref_close": 133.0
-        },
-        {
-          "code": "002436",
-          "name": "兴森科技",
-          "score": 11.748918987132582,
-          "ref_close": 29.05
-        },
-        {
-          "code": "300604",
-          "name": "长川科技",
-          "score": 11.683510386653879,
-          "ref_close": 238.56
-        },
-        {
-          "code": "000158",
-          "name": "常山北明",
-          "score": 11.51384078717848,
-          "ref_close": 16.8
-        },
-        {
-          "code": "002484",
-          "name": "江海股份",
-          "score": 11.49834519556793,
-          "ref_close": 34.32
-        },
-        {
-          "code": "600410",
-          "name": "华胜天成",
-          "score": 11.420573912965462,
-          "ref_close": 22.99
-        },
-        {
-          "code": "603236",
-          "name": "移远通信",
-          "score": 11.3041798924977,
-          "ref_close": 94.22
-        },
-        {
-          "code": "000988",
-          "name": "华工科技",
-          "score": 11.273644547000572,
-          "ref_close": 70.97
-        },
-        {
-          "code": "688172",
-          "name": "燕东微",
-          "score": 10.951604174852298,
-          "ref_close": 44.77
-        }
-      ],
-      "config": {
-        "hold": 3,
-        "top_n": 20,
-        "sell_at": "close",
-        "gate": "ma60",
-        "windows": {
-          "vol_ma": 5,
-          "to_window": 20,
-          "pos_window": 120
-        },
-        "weights": {
-          "theme_mom5": 1.0,
-          "theme_zt": -0.5,
-          "theme_rank": 0.0,
-          "theme_rs": 2.0,
-          "zt_premium": -0.5
-        },
-        "label": "奔跑配置"
-      },
-      "coverage": {
-        "loaded": 1600,
-        "expected": 1600,
-        "inactive_errors": {},
-        "vendors": [
-          "Eastmoney",
-          "Tencent rich kline"
-        ],
-        "board_catalog_asof": "2026-11-27"
-      },
-      "live_patch": "causal turnover expanding bounds; constant premium contributes zero; no stale-date fallback"
+      "status": "data_error",
+      "asof": "2026-12-01",
+      "exec_day": "2026-12-02",
+      "error": "stock coverage 966/1600",
+      "picks": []
     },
     "original": {
       "strategy": "original",
-      "label": "原版配置",
-      "status": "ok",
-      "asof": "2026-11-30",
-      "exec_day": "2026-12-01",
-      "gate_on": true,
-      "picks": [
-        {
-          "code": "300339",
-          "name": "润和软件",
-          "score": 20.61962282760147,
-          "ref_close": 41.63
-        },
-        {
-          "code": "000034",
-          "name": "神州数码",
-          "score": 14.488498296593578,
-          "ref_close": 23.49
-        },
-        {
-          "code": "600839",
-          "name": "四川长虹",
-          "score": 13.229261498977174,
-          "ref_close": 7.29
-        },
-        {
-          "code": "002025",
-          "name": "航天电器",
-          "score": 11.675607284475156,
-          "ref_close": 60.79
-        },
-        {
-          "code": "300567",
-          "name": "精测电子",
-          "score": 10.908314744311308,
-          "ref_close": 120.53
-        },
-        {
-          "code": "688048",
-          "name": "长光华芯",
-          "score": 10.821264507834595,
-          "ref_close": 150.76
-        },
-        {
-          "code": "002436",
-          "name": "兴森科技",
-          "score": 10.607088209949653,
-          "ref_close": 29.05
-        },
-        {
-          "code": "688809",
-          "name": "强一股份",
-          "score": 10.452421876195219,
-          "ref_close": 298.24
-        },
-        {
-          "code": "688195",
-          "name": "腾景科技",
-          "score": 10.27855623695294,
-          "ref_close": 122.81
-        },
-        {
-          "code": "002837",
-          "name": "英维克",
-          "score": 10.27257847191312,
-          "ref_close": 37.0
-        },
-        {
-          "code": "603236",
-          "name": "移远通信",
-          "score": 10.171443858485897,
-          "ref_close": 94.22
-        },
-        {
-          "code": "000158",
-          "name": "常山北明",
-          "score": 10.0843863129876,
-          "ref_close": 16.8
-        },
-        {
-          "code": "000988",
-          "name": "华工科技",
-          "score": 10.04019547743312,
-          "ref_close": 70.97
-        },
-        {
-          "code": "002484",
-          "name": "江海股份",
-          "score": 9.999093524509076,
-          "ref_close": 34.32
-        },
-        {
-          "code": "600410",
-          "name": "华胜天成",
-          "score": 9.815871328748536,
-          "ref_close": 22.99
-        },
-        {
-          "code": "600236",
-          "name": "桂冠电力",
-          "score": 9.555009045169854,
-          "ref_close": 9.85
-        },
-        {
-          "code": "688820",
-          "name": "盛合晶微",
-          "score": 9.359106543261186,
-          "ref_close": 145.58
-        },
-        {
-          "code": "605358",
-          "name": "立昂微",
-          "score": 9.2602808556639,
-          "ref_close": 29.78
-        },
-        {
-          "code": "600536",
-          "name": "中国软件",
-          "score": 8.71031454459193,
-          "ref_close": 28.79
-        },
-        {
-          "code": "688629",
-          "name": "华丰科技",
-          "score": 8.152598072555442,
-          "ref_close": 133.2
-        }
-      ],
-      "config": {
-        "hold": 3,
-        "top_n": 20,
-        "sell_at": "open",
-        "gate": "ma20",
-        "windows": {
-          "vol_ma": 5,
-          "to_window": 20,
-          "pos_window": 120
-        },
-        "weights": {
-          "theme_mom5": 1.0,
-          "theme_zt": 0.0,
-          "theme_rank": -0.5,
-          "theme_rs": 0.5,
-          "zt_premium": -0.5
-        },
-        "label": "原版配置"
-      },
-      "coverage": {
-        "loaded": 1600,
-        "expected": 1600,
-        "inactive_errors": {},
-        "vendors": [
-          "Eastmoney",
-          "Tencent rich kline"
-        ],
-        "board_catalog_asof": "2026-11-27"
-      },
-      "live_patch": "causal turnover expanding bounds; constant premium contributes zero; no stale-date fallback"
+      "status": "data_error",
+      "asof": "2026-12-01",
+      "exec_day": "2026-12-02",
+      "error": "stock coverage 966/1600",
+      "picks": []
     },
     "wild": {
       "strategy": "wild",
-      "label": "狂暴配置",
-      "status": "ok",
-      "asof": "2026-11-30",
-      "exec_day": "2026-12-01",
-      "gate_on": false,
-      "picks": [
-        {
-          "code": "300339",
-          "name": "润和软件",
-          "score": 22.717734912028792,
-          "ref_close": 41.63
-        },
-        {
-          "code": "000034",
-          "name": "神州数码",
-          "score": 16.1340155433288,
-          "ref_close": 23.49
-        }
-      ],
-      "config": {
-        "hold": 1,
-        "top_n": 2,
-        "sell_at": "close",
-        "gate": "ma120",
-        "windows": {
-          "vol_ma": 3,
-          "to_window": 20,
-          "pos_window": 60
-        },
-        "weights": {
-          "theme_mom5": 1.0,
-          "theme_zt": 1.0,
-          "theme_rank": -0.5,
-          "theme_rs": 0.5,
-          "zt_premium": -0.5
-        },
-        "label": "狂暴配置"
-      },
-      "coverage": {
-        "loaded": 1600,
-        "expected": 1600,
-        "inactive_errors": {},
-        "vendors": [
-          "Eastmoney",
-          "Tencent rich kline"
-        ],
-        "board_catalog_asof": "2026-11-27"
-      },
-      "live_patch": "causal turnover expanding bounds; constant premium contributes zero; no stale-date fallback"
+      "status": "data_error",
+      "asof": "2026-12-01",
+      "exec_day": "2026-12-02",
+      "error": "stock coverage 966/1600",
+      "picks": []
     },
     "B0": {
       "strategy": "B0",
       "status": "data_error",
-      "asof": "2026-11-30",
-      "exec_day": "2026-12-01",
-      "error": "ETF core/defensive data missing: 000066",
+      "asof": "2026-12-01",
+      "exec_day": "2026-12-02",
+      "error": "ETF history coverage 1565/1766 eligible records; 11 verified age-ineligible; unresolved ['158016', '158060', '159319', '159585', '159756', '159799', '512490', '512830', '516170', '517250']",
       "picks": []
     },
     "K3": {
       "strategy": "K3",
       "status": "data_error",
-      "asof": "2026-11-30",
-      "exec_day": "2026-12-01",
-      "error": "ETF core/defensive data missing: 000066",
+      "asof": "2026-12-01",
+      "exec_day": "2026-12-02",
+      "error": "ETF history coverage 1565/1766 eligible records; 11 verified age-ineligible; unresolved ['158016', '158060', '159319', '159585', '159756', '159799', '512490', '512830', '516170', '517250']",
       "picks": []
     },
     "K5": {
       "strategy": "K5",
       "status": "data_error",
-      "asof": "2026-11-30",
-      "exec_day": "2026-12-01",
-      "error": "ETF core/defensive data missing: 000066",
+      "asof": "2026-12-01",
+      "exec_day": "2026-12-02",
+      "error": "ETF history coverage 1565/1766 eligible records; 11 verified age-ineligible; unresolved ['158016', '158060', '159319', '159585', '159756', '159799', '512490', '512830', '516170', '517250']",
       "picks": []
     },
     "DUAL55": {
       "strategy": "DUAL55",
       "status": "data_error",
-      "asof": "2026-11-30",
-      "exec_day": "2026-12-01",
-      "error": "ETF core/defensive data missing: 000066",
+      "asof": "2026-12-01",
+      "exec_day": "2026-12-02",
+      "error": "ETF history coverage 1565/1766 eligible records; 11 verified age-ineligible; unresolved ['158016', '158060', '159319', '159585', '159756', '159799', '512490', '512830', '516170', '517250']",
       "picks": []
     }
   },
-  "stock_hits": {
-    "300339": [
-      "champion",
-      "balanced",
-      "runner",
-      "original",
-      "wild"
-    ],
-    "300567": [
-      "champion",
-      "balanced",
-      "runner",
-      "original"
-    ],
-    "688195": [
-      "champion",
-      "balanced",
-      "runner",
-      "original"
-    ],
-    "600839": [
-      "champion",
-      "balanced",
-      "runner",
-      "original"
-    ],
-    "688629": [
-      "champion",
-      "balanced",
-      "runner",
-      "original"
-    ],
-    "300765": [
-      "champion"
-    ],
-    "301236": [
-      "champion"
-    ],
-    "600582": [
-      "champion"
-    ],
-    "600236": [
-      "champion",
-      "balanced",
-      "original"
-    ],
-    "600410": [
-      "champion",
-      "balanced",
-      "runner",
-      "original"
-    ],
-    "601628": [
-      "champion"
-    ],
-    "688172": [
-      "champion",
-      "runner"
-    ],
-    "688820": [
-      "champion",
-      "balanced",
-      "runner",
-      "original"
-    ],
-    "603236": [
-      "champion",
-      "balanced",
-      "runner",
-      "original"
-    ],
-    "688141": [
-      "champion"
-    ],
-    "002484": [
-      "champion",
-      "balanced",
-      "runner",
-      "original"
-    ],
-    "002436": [
-      "champion",
-      "balanced",
-      "runner",
-      "original"
-    ],
-    "000034": [
-      "champion",
-      "balanced",
-      "runner",
-      "original",
-      "wild"
-    ],
-    "000988": [
-      "champion",
-      "balanced",
-      "runner",
-      "original"
-    ],
-    "600176": [
-      "champion"
-    ],
-    "002025": [
-      "balanced",
-      "runner",
-      "original"
-    ],
-    "688048": [
-      "balanced",
-      "runner",
-      "original"
-    ],
-    "688809": [
-      "balanced",
-      "runner",
-      "original"
-    ],
-    "002837": [
-      "balanced",
-      "runner",
-      "original"
-    ],
-    "000158": [
-      "balanced",
-      "runner",
-      "original"
-    ],
-    "605358": [
-      "balanced",
-      "original"
-    ],
-    "600536": [
-      "balanced",
-      "original"
-    ],
-    "688409": [
-      "runner"
-    ],
-    "300604": [
-      "runner"
-    ]
-  },
+  "stock_hits": {},
   "accounts": {
     "champion": {
       "cash": 200000.0,
       "equity": 200000.0,
       "positions": [],
-      "last_settled": "2026-11-30",
+      "last_settled": "2026-12-01",
       "return_pct": 0.0,
       "corporate_review": []
     },
     "balanced": {
-      "cash": 185680.462656055,
-      "equity": 200401.462656055,
+      "cash": 176625.84081074,
+      "equity": 200161.84081074,
       "positions": [
         {
           "code": "600095",
@@ -889,7 +96,7 @@
           "entry": "2026-11-30",
           "entry_px": 7.060575,
           "cost": 2123.1936817250003,
-          "mark": 7.08,
+          "mark": 6.92,
           "due": "2026-12-03",
           "sell_at": "close"
         },
@@ -899,7 +106,7 @@
           "entry": "2026-11-30",
           "entry_px": 8.502735000000001,
           "cost": 1705.5640054700002,
-          "mark": 8.77,
+          "mark": 8.53,
           "due": "2026-12-03",
           "sell_at": "close"
         },
@@ -909,7 +116,7 @@
           "entry": "2026-11-30",
           "entry_px": 7.000485,
           "cost": 2105.166501455,
-          "mark": 7.29,
+          "mark": 6.92,
           "due": "2026-12-03",
           "sell_at": "close"
         },
@@ -919,7 +126,7 @@
           "entry": "2026-11-30",
           "entry_px": 16.815185,
           "cost": 1686.535315185,
-          "mark": 17.59,
+          "mark": 18.4,
           "due": "2026-12-03",
           "sell_at": "close"
         },
@@ -929,7 +136,7 @@
           "entry": "2026-11-30",
           "entry_px": 19.86976,
           "cost": 1991.9958697599998,
-          "mark": 20.59,
+          "mark": 22.65,
           "due": "2026-12-03",
           "sell_at": "close"
         },
@@ -939,7 +146,7 @@
           "entry": "2026-11-30",
           "entry_px": 11.747595,
           "cost": 2354.5424951900004,
-          "mark": 12.39,
+          "mark": 12.1,
           "due": "2026-12-03",
           "sell_at": "close"
         },
@@ -952,23 +159,63 @@
           "mark": 2.95,
           "due": "2026-12-03",
           "sell_at": "close"
+        },
+        {
+          "code": "000034",
+          "qty": 100,
+          "entry": "2026-12-01",
+          "entry_px": 24.636900000000004,
+          "cost": 2468.7146369000006,
+          "mark": 23.79,
+          "due": "2026-12-04",
+          "sell_at": "close"
+        },
+        {
+          "code": "600839",
+          "qty": 300,
+          "entry": "2026-12-01",
+          "entry_px": 7.320965,
+          "cost": 2201.3114628949997,
+          "mark": 6.92,
+          "due": "2026-12-04",
+          "sell_at": "close"
+        },
+        {
+          "code": "600410",
+          "qty": 100,
+          "entry": "2026-12-01",
+          "entry_px": 24.036,
+          "cost": 2408.624036,
+          "mark": 23.8,
+          "due": "2026-12-04",
+          "sell_at": "close"
+        },
+        {
+          "code": "600236",
+          "qty": 200,
+          "entry": "2026-12-01",
+          "entry_px": 9.85476,
+          "cost": 1975.9717095200003,
+          "mark": 9.79,
+          "due": "2026-12-04",
+          "sell_at": "close"
         }
       ],
-      "last_settled": "2026-11-30",
-      "return_pct": 0.2007313280274925,
+      "last_settled": "2026-12-01",
+      "return_pct": 0.08092040536999967,
       "corporate_review": []
     },
     "runner": {
       "cash": 200000.0,
       "equity": 200000.0,
       "positions": [],
-      "last_settled": "2026-11-30",
+      "last_settled": "2026-12-01",
       "return_pct": 0.0,
       "corporate_review": []
     },
     "original": {
-      "cash": 185680.462656055,
-      "equity": 200401.462656055,
+      "cash": 176625.84081074,
+      "equity": 200161.84081074,
       "positions": [
         {
           "code": "600095",
@@ -976,7 +223,7 @@
           "entry": "2026-11-30",
           "entry_px": 7.060575,
           "cost": 2123.1936817250003,
-          "mark": 7.08,
+          "mark": 6.92,
           "due": "2026-12-03",
           "sell_at": "open"
         },
@@ -986,7 +233,7 @@
           "entry": "2026-11-30",
           "entry_px": 8.502735000000001,
           "cost": 1705.5640054700002,
-          "mark": 8.77,
+          "mark": 8.53,
           "due": "2026-12-03",
           "sell_at": "open"
         },
@@ -996,7 +243,7 @@
           "entry": "2026-11-30",
           "entry_px": 7.000485,
           "cost": 2105.166501455,
-          "mark": 7.29,
+          "mark": 6.92,
           "due": "2026-12-03",
           "sell_at": "open"
         },
@@ -1006,7 +253,7 @@
           "entry": "2026-11-30",
           "entry_px": 16.815185,
           "cost": 1686.535315185,
-          "mark": 17.59,
+          "mark": 18.4,
           "due": "2026-12-03",
           "sell_at": "open"
         },
@@ -1016,7 +263,7 @@
           "entry": "2026-11-30",
           "entry_px": 19.86976,
           "cost": 1991.9958697599998,
-          "mark": 20.59,
+          "mark": 22.65,
           "due": "2026-12-03",
           "sell_at": "open"
         },
@@ -1026,7 +273,7 @@
           "entry": "2026-11-30",
           "entry_px": 11.747595,
           "cost": 2354.5424951900004,
-          "mark": 12.39,
+          "mark": 12.1,
           "due": "2026-12-03",
           "sell_at": "open"
         },
@@ -1039,23 +286,63 @@
           "mark": 2.95,
           "due": "2026-12-03",
           "sell_at": "open"
+        },
+        {
+          "code": "000034",
+          "qty": 100,
+          "entry": "2026-12-01",
+          "entry_px": 24.636900000000004,
+          "cost": 2468.7146369000006,
+          "mark": 23.79,
+          "due": "2026-12-04",
+          "sell_at": "open"
+        },
+        {
+          "code": "600839",
+          "qty": 300,
+          "entry": "2026-12-01",
+          "entry_px": 7.320965,
+          "cost": 2201.3114628949997,
+          "mark": 6.92,
+          "due": "2026-12-04",
+          "sell_at": "open"
+        },
+        {
+          "code": "600410",
+          "qty": 100,
+          "entry": "2026-12-01",
+          "entry_px": 24.036,
+          "cost": 2408.624036,
+          "mark": 23.8,
+          "due": "2026-12-04",
+          "sell_at": "open"
+        },
+        {
+          "code": "600236",
+          "qty": 200,
+          "entry": "2026-12-01",
+          "entry_px": 9.85476,
+          "cost": 1975.9717095200003,
+          "mark": 9.79,
+          "due": "2026-12-04",
+          "sell_at": "open"
         }
       ],
-      "last_settled": "2026-11-30",
-      "return_pct": 0.2007313280274925,
+      "last_settled": "2026-12-01",
+      "return_pct": 0.08092040536999967,
       "corporate_review": []
     },
     "wild": {
       "cash": 200000.0,
       "equity": 200000.0,
       "positions": [],
-      "last_settled": "2026-11-30",
+      "last_settled": "2026-12-01",
       "return_pct": 0.0,
       "corporate_review": []
     },
     "B0": {
       "cash": 19382.825128503988,
-      "equity": 189558.225128504,
+      "equity": 189330.325128504,
       "positions": [
         {
           "code": "511260",
@@ -1063,7 +350,7 @@
           "entry": "2026-11-06",
           "entry_px": 135.9851916,
           "cost": 81599.27407149601,
-          "mark": 136.026,
+          "mark": 136.261,
           "due": null,
           "sell_at": null
         },
@@ -1073,18 +360,18 @@
           "entry": "2026-11-06",
           "entry_px": 8.32,
           "cost": 99017.9008,
-          "mark": 7.442,
+          "mark": 7.411,
           "due": null,
           "sell_at": null
         }
       ],
-      "last_settled": "2026-11-30",
-      "return_pct": -5.22088743574799,
+      "last_settled": "2026-12-01",
+      "return_pct": -5.334837435748008,
       "corporate_review": []
     },
     "K3": {
       "cash": 21532.572845091985,
-      "equity": 199854.772845092,
+      "equity": 200154.07284509199,
       "positions": [
         {
           "code": "511260",
@@ -1092,7 +379,7 @@
           "entry": "2026-11-06",
           "entry_px": 135.9851916,
           "cost": 176798.42715490801,
-          "mark": 136.026,
+          "mark": 136.261,
           "due": null,
           "sell_at": null
         },
@@ -1102,18 +389,18 @@
           "entry": "2026-11-06",
           "entry_px": 8.32,
           "cost": 1669.0,
-          "mark": 7.442,
+          "mark": 7.411,
           "due": null,
           "sell_at": null
         }
       ],
-      "last_settled": "2026-11-30",
-      "return_pct": -0.07261357745400598,
+      "last_settled": "2026-12-01",
+      "return_pct": 0.07703642254599519,
       "corporate_review": []
     },
     "K5": {
       "cash": 19382.825128503988,
-      "equity": 189558.225128504,
+      "equity": 189330.325128504,
       "positions": [
         {
           "code": "511260",
@@ -1121,7 +408,7 @@
           "entry": "2026-11-06",
           "entry_px": 135.9851916,
           "cost": 81599.27407149601,
-          "mark": 136.026,
+          "mark": 136.261,
           "due": null,
           "sell_at": null
         },
@@ -1131,18 +418,18 @@
           "entry": "2026-11-06",
           "entry_px": 8.32,
           "cost": 99017.9008,
-          "mark": 7.442,
+          "mark": 7.411,
           "due": null,
           "sell_at": null
         }
       ],
-      "last_settled": "2026-11-30",
-      "return_pct": -5.22088743574799,
+      "last_settled": "2026-12-01",
+      "return_pct": -5.334837435748008,
       "corporate_review": []
     },
     "DUAL55": {
       "cash": 4979.581600000003,
-      "equity": 30003.881600000008,
+      "equity": 30028.281600000002,
       "positions": [
         {
           "code": "511260",
@@ -1150,7 +437,7 @@
           "entry": "2026-11-12",
           "entry_px": 135.947184,
           "cost": 13599.7184,
-          "mark": 136.026,
+          "mark": 136.261,
           "due": null,
           "sell_at": null
         },
@@ -1160,17 +447,18 @@
           "entry": "2026-11-12",
           "entry_px": 114.157,
           "cost": 11420.699999999999,
-          "mark": 114.217,
+          "mark": 114.226,
           "due": null,
           "sell_at": null
         }
       ],
-      "last_settled": "2026-11-30",
-      "return_pct": 0.012938666666695298,
+      "last_settled": "2026-12-01",
+      "return_pct": 0.09427200000000635,
       "corporate_review": []
     }
   },
   "errors": {
-    "etf": "ETF core/defensive data missing: 000066"
+    "stock": "stock coverage 966/1600",
+    "etf": "ETF history coverage 1565/1766 eligible records; 11 verified age-ineligible; unresolved ['158016', '158060', '159319', '159585', '159756', '159799', '512490', '512830', '516170', '517250']"
   }
 }
