@@ -1,7 +1,7 @@
 {
   "purpose": "S9 independent post-close recovery",
   "market_date": "2026-12-02",
-  "requested_at": "2026-12-02T16:42:03+08:00",
+  "requested_at": "2026-12-02T17:44:41+08:00",
   "missing_strategies": [
     "champion",
     "balanced",
@@ -12,5 +12,5 @@
     "K3",
     "K5"
   ],
-  "reason": "Report asof is today but generated_at 15:37 Beijing is before required 16:30. All eight accounts last_settled today, but all signals have status=data_error: stock coverage 45/1600; ETF history coverage 1375/1756 eligible records. Latest main daily.yml run 46831801030 completed with scan failure; no queued or running scan."
+  "reason": "Report asof is today and generated_at is 16:57 Beijing; all eight accounts last_settled today. All eight signals remain status=data_error: stock coverage 590/1600; ETF history coverage 1484/1756 eligible records. Latest main daily.yml run 46843726906 completed with scan failure; no queued or running scan."
 }
