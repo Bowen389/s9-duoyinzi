@@ -1,0 +1,8 @@
+{
+  "strategy": "DUAL55",
+  "status": "data_error",
+  "asof": "2026-12-02",
+  "exec_day": "2026-12-03",
+  "error": "ETF history coverage 1375/1756 eligible records; 21 verified age-ineligible; unresolved ['159319', '159585', '159756', '159799', '512830', '516170', '517980', '526020', '560430', '561270']",
+  "picks": []
+}

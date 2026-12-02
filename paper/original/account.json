@@ -2,7 +2,7 @@
   "strategy": "original",
   "start": "2026-11-06",
   "initial_cash": 200000.0,
-  "cash": 176625.84081074,
+  "cash": 167384.93810263497,
   "lots": [
     {
       "code": "600095",
@@ -10,7 +10,7 @@
       "entry": "2026-11-30",
       "entry_px": 7.060575,
       "cost": 2123.1936817250003,
-      "mark": 6.92,
+      "mark": 7.04,
       "due": "2026-12-03",
       "sell_at": "open"
     },
@@ -20,7 +20,7 @@
       "entry": "2026-11-30",
       "entry_px": 8.502735000000001,
       "cost": 1705.5640054700002,
-      "mark": 8.53,
+      "mark": 9.04,
       "due": "2026-12-03",
       "sell_at": "open"
     },
@@ -30,7 +30,7 @@
       "entry": "2026-11-30",
       "entry_px": 7.000485,
       "cost": 2105.166501455,
-      "mark": 6.92,
+      "mark": 7.61,
       "due": "2026-12-03",
       "sell_at": "open"
     },
@@ -40,7 +40,7 @@
       "entry": "2026-11-30",
       "entry_px": 16.815185,
       "cost": 1686.535315185,
-      "mark": 18.4,
+      "mark": 18.81,
       "due": "2026-12-03",
       "sell_at": "open"
     },
@@ -50,7 +50,7 @@
       "entry": "2026-11-30",
       "entry_px": 19.86976,
       "cost": 1991.9958697599998,
-      "mark": 22.65,
+      "mark": 21.74,
       "due": "2026-12-03",
       "sell_at": "open"
     },
@@ -60,7 +60,7 @@
       "entry": "2026-11-30",
       "entry_px": 11.747595,
       "cost": 2354.5424951900004,
-      "mark": 12.1,
+      "mark": 12.74,
       "due": "2026-12-03",
       "sell_at": "open"
     },
@@ -70,7 +70,7 @@
       "entry": "2026-11-30",
       "entry_px": 2.9343950000000003,
       "cost": 2352.53947516,
-      "mark": 2.95,
+      "mark": 3.08,
       "due": "2026-12-03",
       "sell_at": "open"
     },
@@ -80,7 +80,7 @@
       "entry": "2026-12-01",
       "entry_px": 24.636900000000004,
       "cost": 2468.7146369000006,
-      "mark": 23.79,
+      "mark": 26.17,
       "due": "2026-12-04",
       "sell_at": "open"
     },
@@ -90,7 +90,7 @@
       "entry": "2026-12-01",
       "entry_px": 7.320965,
       "cost": 2201.3114628949997,
-      "mark": 6.92,
+      "mark": 7.61,
       "due": "2026-12-04",
       "sell_at": "open"
     },
@@ -100,7 +100,7 @@
       "entry": "2026-12-01",
       "entry_px": 24.036,
       "cost": 2408.624036,
-      "mark": 23.8,
+      "mark": 26.18,
       "due": "2026-12-04",
       "sell_at": "open"
     },
@@ -110,12 +110,52 @@
       "entry": "2026-12-01",
       "entry_px": 9.85476,
       "cost": 1975.9717095200003,
-      "mark": 9.79,
+      "mark": 9.77,
       "due": "2026-12-04",
+      "sell_at": "open"
+    },
+    {
+      "code": "600410",
+      "qty": 100,
+      "entry": "2026-12-02",
+      "entry_px": 24.907305,
+      "cost": 2495.755407305,
+      "mark": 26.18,
+      "due": "2026-12-07",
+      "sell_at": "open"
+    },
+    {
+      "code": "000062",
+      "qty": 100,
+      "entry": "2026-12-02",
+      "entry_px": 21.99294,
+      "cost": 2204.31599294,
+      "mark": 23.72,
+      "due": "2026-12-07",
+      "sell_at": "open"
+    },
+    {
+      "code": "000002",
+      "qty": 700,
+      "entry": "2026-12-02",
+      "entry_px": 3.12468,
+      "cost": 2192.2978727600002,
+      "mark": 3.09,
+      "due": "2026-12-07",
+      "sell_at": "open"
+    },
+    {
+      "code": "601360",
+      "qty": 300,
+      "entry": "2026-12-02",
+      "entry_px": 7.8117,
+      "cost": 2348.5334351,
+      "mark": 8.2,
+      "due": "2026-12-07",
       "sell_at": "open"
     }
   ],
-  "last_settled": "2026-12-01",
+  "last_settled": "2026-12-02",
   "trades": [
     {
       "date": "2026-11-30",
@@ -226,6 +266,46 @@
       "price": 9.85476,
       "fee": 5.019709520000106,
       "cash": 176625.84081074
+    },
+    {
+      "date": "2026-12-02",
+      "phase": "open",
+      "code": "600410",
+      "side": "BUY",
+      "qty": 100,
+      "price": 24.907305,
+      "fee": 5.024907304999942,
+      "cash": 174130.085403435
+    },
+    {
+      "date": "2026-12-02",
+      "phase": "open",
+      "code": "000062",
+      "side": "BUY",
+      "qty": 100,
+      "price": 21.99294,
+      "fee": 5.021992940000018,
+      "cash": 171925.76941049498
+    },
+    {
+      "date": "2026-12-02",
+      "phase": "open",
+      "code": "000002",
+      "side": "BUY",
+      "qty": 700,
+      "price": 3.12468,
+      "fee": 5.021872759999951,
+      "cash": 169733.47153773496
+    },
+    {
+      "date": "2026-12-02",
+      "phase": "open",
+      "code": "601360",
+      "side": "BUY",
+      "qty": 300,
+      "price": 7.8117,
+      "fee": 5.023435099999915,
+      "cash": 167384.93810263497
     }
   ],
   "nav": [
@@ -371,6 +451,14 @@
       "equity": 200161.84081074,
       "return_pct": 0.08092040536999967,
       "positions": 10,
+      "valuation_review": false
+    },
+    {
+      "date": "2026-12-02",
+      "cash": 167384.93810263497,
+      "equity": 201739.93810263497,
+      "return_pct": 0.8699690513174874,
+      "positions": 13,
       "valuation_review": false
     }
   ],
@@ -548,9 +636,105 @@
       "code": "688629",
       "event": "BUY_UNFILLED",
       "reason": "insufficient lot budget"
+    },
+    {
+      "date": "2026-12-02",
+      "code": "002261",
+      "event": "BUY_UNFILLED",
+      "reason": "insufficient lot budget"
+    },
+    {
+      "date": "2026-12-02",
+      "code": "000034",
+      "event": "BUY_UNFILLED",
+      "reason": "insufficient lot budget"
+    },
+    {
+      "date": "2026-12-02",
+      "code": "002281",
+      "event": "BUY_UNFILLED",
+      "reason": "insufficient lot budget"
+    },
+    {
+      "date": "2026-12-02",
+      "code": "000158",
+      "event": "BUY_UNFILLED",
+      "reason": "missing/suspended/limit"
+    },
+    {
+      "date": "2026-12-02",
+      "code": "002436",
+      "event": "BUY_UNFILLED",
+      "reason": "insufficient lot budget"
+    },
+    {
+      "date": "2026-12-02",
+      "code": "603186",
+      "event": "BUY_UNFILLED",
+      "reason": "insufficient lot budget"
+    },
+    {
+      "date": "2026-12-02",
+      "code": "000636",
+      "event": "BUY_UNFILLED",
+      "reason": "insufficient lot budget"
+    },
+    {
+      "date": "2026-12-02",
+      "code": "300454",
+      "event": "BUY_UNFILLED",
+      "reason": "insufficient lot budget"
+    },
+    {
+      "date": "2026-12-02",
+      "code": "688828",
+      "event": "BUY_UNFILLED",
+      "reason": "insufficient lot budget"
+    },
+    {
+      "date": "2026-12-02",
+      "code": "688826",
+      "event": "BUY_UNFILLED",
+      "reason": "insufficient lot budget"
+    },
+    {
+      "date": "2026-12-02",
+      "code": "603236",
+      "event": "BUY_UNFILLED",
+      "reason": "insufficient lot budget"
+    },
+    {
+      "date": "2026-12-02",
+      "code": "002222",
+      "event": "BUY_UNFILLED",
+      "reason": "insufficient lot budget"
+    },
+    {
+      "date": "2026-12-02",
+      "code": "600111",
+      "event": "BUY_UNFILLED",
+      "reason": "insufficient lot budget"
+    },
+    {
+      "date": "2026-12-02",
+      "code": "000831",
+      "event": "BUY_UNFILLED",
+      "reason": "insufficient lot budget"
+    },
+    {
+      "date": "2026-12-02",
+      "code": "688180",
+      "event": "BUY_UNFILLED",
+      "reason": "insufficient lot budget"
+    },
+    {
+      "date": "2026-12-02",
+      "code": "300339",
+      "event": "BUY_UNFILLED",
+      "reason": "insufficient lot budget"
     }
   ],
   "last_exit": {},
-  "peak": 200401.462656055,
+  "peak": 201739.93810263497,
   "corporate_review": []
 }
