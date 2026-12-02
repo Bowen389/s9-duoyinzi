@@ -1,8 +1,160 @@
 {
   "strategy": "original",
-  "status": "data_error",
+  "label": "原版配置",
+  "status": "ok",
   "asof": "2026-12-02",
   "exec_day": "2026-12-03",
-  "error": "stock coverage 590/1600",
-  "picks": []
+  "gate_on": true,
+  "picks": [
+    {
+      "code": "000158",
+      "name": "常山北明",
+      "score": 15.260511881265472,
+      "ref_close": 20.33
+    },
+    {
+      "code": "600410",
+      "name": "华胜天成",
+      "score": 14.931097196615802,
+      "ref_close": 26.18
+    },
+    {
+      "code": "002261",
+      "name": "拓维信息",
+      "score": 14.731659792389255,
+      "ref_close": 30.7
+    },
+    {
+      "code": "000062",
+      "name": "深圳华强",
+      "score": 14.177799634716465,
+      "ref_close": 23.72
+    },
+    {
+      "code": "002065",
+      "name": "东华软件",
+      "score": 12.102599995495716,
+      "ref_close": 6.71
+    },
+    {
+      "code": "688835",
+      "name": "高凯技术",
+      "score": 11.445497051873458,
+      "ref_close": 302.0
+    },
+    {
+      "code": "002436",
+      "name": "兴森科技",
+      "score": 10.816641632029247,
+      "ref_close": 33.58
+    },
+    {
+      "code": "688809",
+      "name": "强一股份",
+      "score": 10.611785495185412,
+      "ref_close": 318.66
+    },
+    {
+      "code": "000034",
+      "name": "神州数码",
+      "score": 9.384009745944399,
+      "ref_close": 26.17
+    },
+    {
+      "code": "301236",
+      "name": "软通动力",
+      "score": 9.369845355933608,
+      "ref_close": 40.64
+    },
+    {
+      "code": "301316",
+      "name": "慧博云通",
+      "score": 9.281042651123656,
+      "ref_close": 52.42
+    },
+    {
+      "code": "600839",
+      "name": "四川长虹",
+      "score": 8.979714515158658,
+      "ref_close": 7.61
+    },
+    {
+      "code": "300339",
+      "name": "润和软件",
+      "score": 8.885033298383926,
+      "ref_close": 43.96
+    },
+    {
+      "code": "603186",
+      "name": "华正新材",
+      "score": 8.818004345673023,
+      "ref_close": 157.89
+    },
+    {
+      "code": "002025",
+      "name": "航天电器",
+      "score": 8.811660506533135,
+      "ref_close": 63.16
+    },
+    {
+      "code": "000951",
+      "name": "中国重汽",
+      "score": 8.150240443400591,
+      "ref_close": 18.31
+    },
+    {
+      "code": "688801",
+      "name": "燧原科技",
+      "score": 7.906890087280825,
+      "ref_close": 472.69
+    },
+    {
+      "code": "000831",
+      "name": "中国稀土",
+      "score": 7.552730500886295,
+      "ref_close": 44.95
+    },
+    {
+      "code": "002179",
+      "name": "中航光电",
+      "score": 7.473545121201395,
+      "ref_close": 36.0
+    },
+    {
+      "code": "600601",
+      "name": "方正科技",
+      "score": 7.120713242333212,
+      "ref_close": 9.85
+    }
+  ],
+  "config": {
+    "hold": 3,
+    "top_n": 20,
+    "sell_at": "open",
+    "gate": "ma20",
+    "windows": {
+      "vol_ma": 5,
+      "to_window": 20,
+      "pos_window": 120
+    },
+    "weights": {
+      "theme_mom5": 1.0,
+      "theme_zt": 0.0,
+      "theme_rank": -0.5,
+      "theme_rs": 0.5,
+      "zt_premium": -0.5
+    },
+    "label": "原版配置"
+  },
+  "coverage": {
+    "loaded": 1600,
+    "expected": 1600,
+    "inactive_errors": {},
+    "vendors": [
+      "Eastmoney",
+      "Tencent rich kline"
+    ],
+    "board_catalog_asof": "2026-11-27"
+  },
+  "live_patch": "causal turnover expanding bounds; constant premium contributes zero; no stale-date fallback"
 }
