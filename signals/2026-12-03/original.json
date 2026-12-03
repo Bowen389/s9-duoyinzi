@@ -1,0 +1,8 @@
+{
+  "strategy": "original",
+  "status": "data_error",
+  "asof": "2026-12-03",
+  "exec_day": "2026-12-04",
+  "error": "stock coverage 659/1600",
+  "picks": []
+}

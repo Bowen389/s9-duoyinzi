@@ -1,0 +1,8 @@
+{
+  "strategy": "B0",
+  "status": "data_error",
+  "asof": "2026-12-03",
+  "exec_day": "2026-12-04",
+  "error": "ETF history coverage 1687/1757 eligible records; 20 verified age-ineligible; unresolved ['159319', '159585', '159756', '159799', '512830', '516170', '517980', '526020', '560430', '561270']",
+  "picks": []
+}
