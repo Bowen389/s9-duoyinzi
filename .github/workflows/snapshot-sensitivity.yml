@@ -8,7 +8,7 @@ permissions:
 jobs:
   compare:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -34,7 +34,7 @@ jobs:
           from strategies import champion_source as ch
 
           start, end, snapshot = '2024-01-04', '2026-11-05', '2026-11-06'
-          output = Path('factor-gate-research')
+          output = Path('balanced-execution-audit')
           output.mkdir(exist_ok=True)
           result = {'start': start, 'end': end, 'snapshot': snapshot, 'budget_per_trade': 10000,
                     'account_denominator': 200000, 'variants': {}}
@@ -70,107 +70,99 @@ jobs:
               ch.add_zt_ecofactors = signals.causal_ecology
               bars = large.set_index(['日期','code'])[['开盘','最高','最低','收盘','成交量']]
               names = spot.set_index('code6')['名称'].to_dict()
-              profiles = {
-                  'balanced_ref': ((5,20,120), None, 'balanced'),
-                  'runner_ref': ((5,20,120), None, 'runner'),
-                  'price_volume': (None, (1.6,.7,.8,.2,1.2,-.8,-.4,0,0,0,0), None),
-                  'relative_strength': (None, (.8,.6,.6,.4,1.0,-.5,-.4,.3,0,-.2,2.0), None),
-                  'sector_momentum': (None, (1.0,.5,.5,.5,.8,-.5,-.3,1.4,.6,.4,.8), None),
-                  'cool_sector_leader': (None, (1.2,.6,.7,.2,1.0,-.8,-.4,-.8,-.5,-.3,2.0), None),
-                  'low_vol_position': (None, (.7,1.2,.4,0,1.4,-1.2,-.5,.2,0,0,.7), None),
-                  'volume_open_impulse': (None, (2.0,.3,1.6,.8,.4,-.3,-.3,.5,.3,0,1.2), None),
-              }
-              factors = ['vol_ratio','turnover_score','open_str','zt_count','position','amplitude','mktcap',
-                         'theme_mom5','theme_zt','theme_rank','theme_rs']
-              result['factor_order'] = factors
-              result['profiles'] = profiles
-              index_close = idx.sort_values('日期').set_index('日期')['收盘']
-              ma = {n:index_close.rolling(n).mean() for n in (20,60,120)}
-              gates = {f'MA{n}': index_close.gt(m) for n,m in ma.items()}
-              gates['MA20+MA60'] = gates['MA20'] & gates['MA60']
-              gates['MA20+rising'] = gates['MA20'] & ma[20].gt(ma[20].shift(5))
-              gates['MA60+positive5d'] = gates['MA60'] & index_close.pct_change(5).gt(0)
-              result['windows'] = {'fast': [3,10,60], 'medium': [5,20,120], 'slow': [10,40,120]}
-              for window_name, window in result['windows'].items():
-                win = dict(zip(('vol_ma','to_window','pos_window'),window))
-                group_frame = ch.compute_factors(large, win, ch.VERSIONS['balanced']['weights'], mapping, bd, spot)
-                standardized = {}
-                for col in factors:
-                    g = group_frame.groupby('日期')[col]
-                    standardized[col] = ((group_frame[col]-g.transform('mean'))/(g.transform('std')+1e-12)).clip(-3,3)
-                for profile, (_, weights, reference) in profiles.items():
-                  if reference and window_name != 'medium':
-                      continue
-                  version = f'{profile}-{window_name}'
-                  if reference:
-                      score = group_frame['score_raw'] + sum(ch.VERSIONS[reference]['weights'][k]*group_frame['z_'+k]
-                                                             for k in ch.FACTORS)
-                  else:
-                      score = sum(w*standardized[k] for w,k in zip(weights,factors) if w)
-                  f = group_frame.loc[group_frame['成交量'].gt(0), ['日期','code']].copy()
-                  f['score'] = score
-                  f = f.replace([np.inf,-np.inf],np.nan).dropna()
-                  picks = f.sort_values(['日期','score','code'], ascending=[True,False,True]).groupby('日期').head(2)
-                  ranked = {day: list(g.itertuples(index=False,name=None)) for day,g in picks.groupby('日期')}
-                  del f, picks
-                  result['variants'][version] = {}
-                  for hold in (1, 4):
-                      ledger, attempted, signal_days = [], 0, 0
-                      for i, signal_day in enumerate(days):
-                          exit_i = i+1+hold
-                          if i+1+4 >= len(days):
-                              break
-                          ranked_today = ranked.get(signal_day, [])
-                          if len(ranked_today) < 2:
-                              continue
-                          signal_days += 1
-                          buy_day, sell_day = days[i+1], days[exit_i]
-                          for rank, (_, code, score) in enumerate(ranked_today, 1):
-                              attempted += 1
-                              if (buy_day,code) not in bars.index or (sell_day,code) not in bars.index:
+              cfg = ch.VERSIONS['balanced']
+              f = ch.compute_factors(large, cfg['windows'], cfg['weights'], mapping, bd, spot)
+              valid = f.loc[f['成交量'].gt(0)].replace([np.inf,-np.inf],np.nan).dropna(subset=['score'])
+              selected = valid.sort_values(['日期','score','code'],ascending=[True,False,True]).groupby('日期').head(2)
+              ranked = {str(d.date()):g.code.tolist() for d,g in selected.groupby('日期')}
+              gate = ch.build_trend(idx,'ma20')
+              wanted = sorted(set(selected.code))
+              raw, raw_errors = data.histories(wanted, end, adjusted=False)
+              result['raw_coverage'] = {'wanted':len(wanted),'loaded':len(raw),'errors':raw_errors}
+              if raw_errors:
+                  raise RuntimeError('Raw histories incomplete; cannot silently discard symbols')
+              quotes = {code:g.sort_values('date').set_index('date') for code,g in raw.items()}
+              qquotes = {code:g.sort_values('日期').set_index('日期') for code,g in large.groupby('code')}
+              def bar(code, date):
+                  frame = quotes.get(code)
+                  if frame is None or date not in frame.index:
+                      return None
+                  r = frame.loc[date]
+                  i = frame.index.get_loc(date)
+                  if i == 0:
+                      return None
+                  previous = frame.iloc[i-1]
+                  prev = float(previous.close)
+                  qf = qquotes[code]
+                  factor = float(qf.loc[date,'收盘']) / float(r.close)
+                  pfactor = float(qf.loc[frame.index[i-1],'收盘'])/prev
+                  review = abs(factor/pfactor-1) > .003
+                  return dict(open=float(r.open),close=float(r.close),high=float(r.high),low=float(r.low),
+                              prev=prev,volume=float(r.volume),factor=factor,review=review)
+              def fees(v, side):
+                  return max(5.,v*.00025)+v*.00001+(v*.0005 if side=='SELL' else 0.)
+              result['variants'] = {}
+              for hold in (3,4):
+                  cash=200000.; lots=[]; trades=[]; nav=[]; events=[]
+                  for i,day in enumerate(days):
+                      if i:
+                          signal_day=days[i-1]
+                          if i+hold<len(days) and bool(gate.get(signal_day,False)):
+                              for code in ranked.get(str(signal_day.date()),[]):
+                                  b=bar(code,day)
+                                  if not b or b['volume']<=0 or b['review']:
+                                      events.append(dict(date=str(day.date()),code=code,reason='entry_missing_or_corporate_action'))
+                                      continue
+                                  limit=.20 if code.startswith(('30','68')) else .10
+                                  upper=round(b['prev']*(1+limit)+1e-8,2)
+                                  if b['open']>=upper-.005:
+                                      events.append(dict(date=str(day.date()),code=code,reason='open_limit_up'))
+                                      continue
+                                  price=min(b['high'],b['open']*1.0015)
+                                  step,minimum=(1,200) if code.startswith('68') else (100,100)
+                                  quantity=math.floor(min(cash,10000)/price/step)*step
+                                  while quantity>=minimum and quantity*price+fees(quantity*price,'BUY')>min(cash,10000):
+                                      quantity-=step
+                                  if quantity<minimum:
+                                      events.append(dict(date=str(day.date()),code=code,reason='lot_budget'))
+                                      continue
+                                  cost=quantity*price+fees(quantity*price,'BUY')
+                                  cash-=cost
+                                  lots.append(dict(code=code,qty=quantity,cost=cost,entry=str(day.date()),
+                                                   due=days[i+hold],mark=b['close'],factor=b['factor'],review=False))
+                      for lot in list(lots):
+                          b=bar(lot['code'],day)
+                          if b:
+                              lot['mark']=b['close']
+                              if abs(b['factor']/lot['factor']-1)>.003:
+                                  lot['review']=True
+                          if lot['due']<=day:
+                              if lot['review']:
+                                  events.append(dict(date=str(day.date()),code=lot['code'],reason='corporate_action_quarantine'))
                                   continue
-                              b = bars.loc[(buy_day,code)]
-                              s = bars.loc[(sell_day,code)]
-                              buy_px = float(b['开盘'])
-                              sell_px = float(s['收盘'])
-                              if not (math.isfinite(buy_px) and math.isfinite(sell_px) and buy_px>0 and sell_px>0):
+                              limit=.20 if lot['code'].startswith(('30','68')) else .10
+                              if not b or b['volume']<=0 or b['close']<=round(b['prev']*(1-limit)+1e-8,2)+.005:
                                   continue
-                              if abs(buy_px-float(b['最高']))/buy_px < .002:
-                                  continue
-                              ret = (sell_px/(1+ch.SELL_COST))/(buy_px/(1-ch.BUY_COST))-1
-                              rounded = round(buy_px,3)
-                              if rounded <= 0:
-                                  continue
-                              shares = math.floor(10000/rounded)
-                              shares = (shares if shares>=200 else 0) if code.startswith('688') else shares//100*100
-                              principal = shares*rounded
-                              ledger.append(dict(signal_date=str(signal_day.date()),rank=rank,code=code,name=names.get(code,code),
-                                                 score=score,buy_date=str(buy_day.date()),sell_date=str(sell_day.date()),
-                                                 buy_px=buy_px,sell_px=sell_px,net_return=ret,full_budget_pnl=ret*10000,
-                                                 shares=shares,lot_principal=principal,lot_pnl=ret*principal))
-                      by_key = result['variants'][version][str(hold)] = {}
-                      cut = '2026-01-01'
-                      def metrics(rows):
-                          daily = defaultdict(float)
-                          for row in rows:
-                              daily[row['sell_date']] += row['lot_pnl']
-                          pnl = high = dd = 0.
-                          for d in sorted(daily):
-                              pnl += daily[d]
-                              high = max(high,pnl)
-                              dd = max(dd,high-pnl)
-                          return dict(trades=len(rows),pnl=pnl,drawdown=dd,
-                                      avg=pnl/len(rows) if rows else None,
-                                      win_rate=sum(r['lot_pnl']>0 for r in rows)/len(rows) if rows else None)
-                      for gate_name, gate in gates.items():
-                          for top in (1,2):
-                              lots = [r for r in ledger if r['shares'] and r['rank'] <= top and
-                                      bool(gate.get(pd.Timestamp(r['signal_date']),False))]
-                              by_key[f'{gate_name}/Top{top}'] = dict(full=metrics(lots),
-                                  train=metrics([r for r in lots if r['sell_date'] < cut]),
-                                  test=metrics([r for r in lots if r['signal_date'] >= cut]))
-                del group_frame, standardized
-                gc.collect()
+                              price=max(b['low'],b['close']*.9985)
+                              proceeds=lot['qty']*price-fees(lot['qty']*price,'SELL')
+                              cash+=proceeds
+                              trades.append(dict(code=lot['code'],buy_date=lot['entry'],sell_date=str(day.date()),
+                                                 qty=lot['qty'],cost=lot['cost'],proceeds=proceeds,pnl=proceeds-lot['cost']))
+                              lots.remove(lot)
+                      eq=cash+sum(l['qty']*l['mark'] for l in lots)
+                      nav.append(dict(date=str(day.date()),equity=eq,cash=cash,lots=len(lots)))
+                  values=pd.Series([n['equity'] for n in nav])
+                  returns=values.pct_change().dropna()
+                  result['variants'][str(hold)] = dict(equity=values.iloc[-1],pnl=values.iloc[-1]-200000,
+                      account_return=values.iloc[-1]/200000-1,max_drawdown=float((values/values.cummax()-1).min()),
+                      sharpe=float(returns.mean()/returns.std()*np.sqrt(252)),closed_trades=len(trades),
+                      open_lots=len(lots),corporate_review_lots=sum(l['review'] for l in lots),
+                      win_rate=sum(t['pnl']>0 for t in trades)/len(trades) if trades else None,
+                      events=len(events))
+                  for name,rows in [('trades',trades),('nav',nav),('events',events)]:
+                      if rows:
+                          with (output/f'hold{hold}_{name}.csv').open('w',newline='',encoding='utf-8-sig') as file:
+                              writer=csv.DictWriter(file,fieldnames=rows[0].keys());writer.writeheader();writer.writerows(rows)
           except Exception:
               result['error'] = traceback.format_exc()
           (output/'summary.json').write_text(json.dumps(result,ensure_ascii=False,indent=2))
@@ -179,6 +171,6 @@ jobs:
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add factor-gate-research
+          git add balanced-execution-audit
           git commit -m 'Record fixed-snapshot Top2 backtest'
           git push origin HEAD:${{ github.ref_name }}
