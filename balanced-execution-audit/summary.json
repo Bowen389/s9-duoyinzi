@@ -1,0 +1,24 @@
+{
+  "start": "2024-01-04",
+  "end": "2026-11-05",
+  "snapshot": "2026-11-06",
+  "budget_per_trade": 10000,
+  "account_denominator": 200000,
+  "variants": {},
+  "coverage": {
+    "loaded": 1600,
+    "expected": 1600,
+    "scored_universe": 800,
+    "history_errors": 0
+  },
+  "sessions": 685,
+  "raw_coverage": {
+    "wanted": 509,
+    "loaded": 507,
+    "errors": {
+      "301696": "301696: 301696: Tencent rich kline missing amount/turnover | push2his.eastmoney.com: ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+      "603459": "603459: 603459: Tencent rich kline missing amount/turnover | push2his.eastmoney.com: ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+    }
+  },
+  "error": "Traceback (most recent call last):\n  File \"<stdin>\", line 56, in <module>\nRuntimeError: Raw histories incomplete; cannot silently discard symbols\n"
+}
