@@ -1,8 +1,159 @@
 {
   "strategy": "runner",
-  "status": "data_error",
+  "label": "奔跑配置",
+  "status": "ok",
   "asof": "2026-12-03",
   "exec_day": "2026-12-04",
-  "error": "stock coverage 659/1600",
-  "picks": []
+  "gate_on": false,
+  "picks": [
+    {
+      "code": "000158",
+      "name": "常山北明",
+      "score": 22.576186121340022,
+      "ref_close": 22.36
+    },
+    {
+      "code": "000034",
+      "name": "神州数码",
+      "score": 17.22930255570056,
+      "ref_close": 28.33
+    },
+    {
+      "code": "002065",
+      "name": "东华软件",
+      "score": 15.777820927610444,
+      "ref_close": 7.38
+    },
+    {
+      "code": "002407",
+      "name": "多氟多",
+      "score": 15.639026092049775,
+      "ref_close": 23.74
+    },
+    {
+      "code": "002152",
+      "name": "广电运通",
+      "score": 15.143945253058973,
+      "ref_close": 9.94
+    },
+    {
+      "code": "000062",
+      "name": "深圳华强",
+      "score": 15.084061380728087,
+      "ref_close": 26.09
+    },
+    {
+      "code": "002281",
+      "name": "光迅科技",
+      "score": 14.535131943114779,
+      "ref_close": 123.7
+    },
+    {
+      "code": "688220",
+      "name": "翱捷科技",
+      "score": 13.452374071694628,
+      "ref_close": 79.8
+    },
+    {
+      "code": "002265",
+      "name": "建设工业",
+      "score": 12.292449654742398,
+      "ref_close": 23.91
+    },
+    {
+      "code": "002683",
+      "name": "广东宏大",
+      "score": 11.377279725367126,
+      "ref_close": 29.14
+    },
+    {
+      "code": "688828",
+      "name": "国仪公司",
+      "score": 11.312412553252159,
+      "ref_close": 81.08
+    },
+    {
+      "code": "688295",
+      "name": "中复神鹰",
+      "score": 11.194701539692709,
+      "ref_close": 31.02
+    },
+    {
+      "code": "688027",
+      "name": "国盾量子",
+      "score": 11.12690532067507,
+      "ref_close": 413.06
+    },
+    {
+      "code": "688826",
+      "name": "频准激光",
+      "score": 10.81677086341516,
+      "ref_close": 662.99
+    },
+    {
+      "code": "688146",
+      "name": "中船特气",
+      "score": 10.741389913725481,
+      "ref_close": 179.76
+    },
+    {
+      "code": "600378",
+      "name": "昊华科技",
+      "score": 10.25392060811755,
+      "ref_close": 35.22
+    },
+    {
+      "code": "688549",
+      "name": "中巨芯",
+      "score": 10.02830790820099,
+      "ref_close": 19.21
+    },
+    {
+      "code": "002131",
+      "name": "利欧股份",
+      "score": 9.745014329982444,
+      "ref_close": 4.4
+    },
+    {
+      "code": "300346",
+      "name": "南大光电",
+      "score": 9.739559058222836,
+      "ref_close": 49.9
+    },
+    {
+      "code": "688548",
+      "name": "广钢气体",
+      "score": 9.466845315632499,
+      "ref_close": 25.63
+    }
+  ],
+  "config": {
+    "hold": 3,
+    "top_n": 20,
+    "sell_at": "close",
+    "gate": "ma60",
+    "windows": {
+      "vol_ma": 5,
+      "to_window": 20,
+      "pos_window": 120
+    },
+    "weights": {
+      "theme_mom5": 1.0,
+      "theme_zt": -0.5,
+      "theme_rank": 0.0,
+      "theme_rs": 2.0,
+      "zt_premium": -0.5
+    },
+    "label": "奔跑配置"
+  },
+  "coverage": {
+    "loaded": 1600,
+    "expected": 1600,
+    "inactive_errors": {},
+    "vendors": [
+      "Tencent rich kline"
+    ],
+    "board_catalog_asof": "2026-11-27"
+  },
+  "live_patch": "causal turnover expanding bounds; constant premium contributes zero; no stale-date fallback"
 }

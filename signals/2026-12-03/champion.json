@@ -1,8 +1,159 @@
 {
   "strategy": "champion",
-  "status": "data_error",
+  "label": "冠军配置",
+  "status": "ok",
   "asof": "2026-12-03",
   "exec_day": "2026-12-04",
-  "error": "stock coverage 659/1600",
-  "picks": []
+  "gate_on": false,
+  "picks": [
+    {
+      "code": "000158",
+      "name": "常山北明",
+      "score": 20.589343065539232,
+      "ref_close": 22.36
+    },
+    {
+      "code": "000034",
+      "name": "神州数码",
+      "score": 15.904501437399599,
+      "ref_close": 28.33
+    },
+    {
+      "code": "002065",
+      "name": "东华软件",
+      "score": 14.33845742669905,
+      "ref_close": 7.38
+    },
+    {
+      "code": "688146",
+      "name": "中船特气",
+      "score": 13.304320351652127,
+      "ref_close": 179.76
+    },
+    {
+      "code": "002407",
+      "name": "多氟多",
+      "score": 12.87718944204952,
+      "ref_close": 23.74
+    },
+    {
+      "code": "002281",
+      "name": "光迅科技",
+      "score": 11.464132615372954,
+      "ref_close": 123.7
+    },
+    {
+      "code": "002265",
+      "name": "建设工业",
+      "score": 10.79528024162613,
+      "ref_close": 23.91
+    },
+    {
+      "code": "002670",
+      "name": "国盛证券",
+      "score": 10.166040466080243,
+      "ref_close": 10.92
+    },
+    {
+      "code": "688027",
+      "name": "国盾量子",
+      "score": 9.556477914692167,
+      "ref_close": 413.06
+    },
+    {
+      "code": "600895",
+      "name": "张江高科",
+      "score": 9.230292140131382,
+      "ref_close": 28.56
+    },
+    {
+      "code": "002131",
+      "name": "利欧股份",
+      "score": 9.122943762692387,
+      "ref_close": 4.4
+    },
+    {
+      "code": "688295",
+      "name": "中复神鹰",
+      "score": 9.104046362237787,
+      "ref_close": 31.02
+    },
+    {
+      "code": "002683",
+      "name": "广东宏大",
+      "score": 8.886707864919448,
+      "ref_close": 29.14
+    },
+    {
+      "code": "000426",
+      "name": "兴业银锡",
+      "score": 8.668855928646042,
+      "ref_close": 22.38
+    },
+    {
+      "code": "300346",
+      "name": "南大光电",
+      "score": 8.370250727915792,
+      "ref_close": 49.9
+    },
+    {
+      "code": "000062",
+      "name": "深圳华强",
+      "score": 8.252911209631204,
+      "ref_close": 26.09
+    },
+    {
+      "code": "688826",
+      "name": "频准激光",
+      "score": 8.21201450125293,
+      "ref_close": 662.99
+    },
+    {
+      "code": "688432",
+      "name": "有研硅",
+      "score": 8.196250464724935,
+      "ref_close": 37.61
+    },
+    {
+      "code": "603486",
+      "name": "科沃斯",
+      "score": 8.060350640117274,
+      "ref_close": 50.4
+    },
+    {
+      "code": "688220",
+      "name": "翱捷科技",
+      "score": 7.99648559972659,
+      "ref_close": 79.8
+    }
+  ],
+  "config": {
+    "hold": 3,
+    "top_n": 20,
+    "sell_at": "close",
+    "gate": "ma120",
+    "windows": {
+      "vol_ma": 10,
+      "to_window": 40,
+      "pos_window": 120
+    },
+    "weights": {
+      "theme_mom5": -0.5,
+      "theme_zt": -0.5,
+      "theme_rank": -0.5,
+      "theme_rs": 2.0,
+      "zt_premium": -0.5
+    },
+    "label": "冠军配置"
+  },
+  "coverage": {
+    "loaded": 1600,
+    "expected": 1600,
+    "inactive_errors": {},
+    "vendors": [
+      "Tencent rich kline"
+    ],
+    "board_catalog_asof": "2026-11-27"
+  },
+  "live_patch": "causal turnover expanding bounds; constant premium contributes zero; no stale-date fallback"
 }
