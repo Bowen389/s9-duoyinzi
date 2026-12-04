@@ -1,8 +1,159 @@
 {
   "strategy": "original",
-  "status": "data_error",
+  "label": "原版配置",
+  "status": "ok",
   "asof": "2026-12-04",
   "exec_day": "2026-12-07",
-  "error": "stock coverage 895/1600",
-  "picks": []
+  "gate_on": false,
+  "picks": [
+    {
+      "code": "688027",
+      "name": "国盾量子",
+      "score": 16.376463364691634,
+      "ref_close": 435.5
+    },
+    {
+      "code": "000066",
+      "name": "中国长城",
+      "score": 15.973315268387328,
+      "ref_close": 14.17
+    },
+    {
+      "code": "002065",
+      "name": "东华软件",
+      "score": 14.129401547199903,
+      "ref_close": 7.35
+    },
+    {
+      "code": "000158",
+      "name": "常山北明",
+      "score": 12.916337111025467,
+      "ref_close": 24.19
+    },
+    {
+      "code": "600410",
+      "name": "华胜天成",
+      "score": 12.681744304924118,
+      "ref_close": 27.5
+    },
+    {
+      "code": "688385",
+      "name": "复旦微电",
+      "score": 11.524295386143319,
+      "ref_close": 49.48
+    },
+    {
+      "code": "688502",
+      "name": "茂莱光学",
+      "score": 10.66008531414137,
+      "ref_close": 558.99
+    },
+    {
+      "code": "301316",
+      "name": "慧博云通",
+      "score": 10.592085784448164,
+      "ref_close": 54.29
+    },
+    {
+      "code": "600570",
+      "name": "恒生电子",
+      "score": 10.379187821018048,
+      "ref_close": 21.48
+    },
+    {
+      "code": "301638",
+      "name": "南网数字",
+      "score": 10.179929534129828,
+      "ref_close": 18.98
+    },
+    {
+      "code": "688047",
+      "name": "龙芯中科",
+      "score": 10.083438492261871,
+      "ref_close": 100.3
+    },
+    {
+      "code": "002049",
+      "name": "紫光国微",
+      "score": 10.069952448360732,
+      "ref_close": 53.65
+    },
+    {
+      "code": "002261",
+      "name": "拓维信息",
+      "score": 9.823631364086989,
+      "ref_close": 32.36
+    },
+    {
+      "code": "688122",
+      "name": "西部超导",
+      "score": 9.812725780750634,
+      "ref_close": 45.85
+    },
+    {
+      "code": "688826",
+      "name": "频准激光",
+      "score": 9.316688496802644,
+      "ref_close": 648.0
+    },
+    {
+      "code": "601360",
+      "name": "三六零",
+      "score": 9.081439390203768,
+      "ref_close": 8.37
+    },
+    {
+      "code": "301717",
+      "name": "超纯应材",
+      "score": 9.064318700195868,
+      "ref_close": 303.2
+    },
+    {
+      "code": "002432",
+      "name": "九安医疗",
+      "score": 8.825775095733807,
+      "ref_close": 51.13
+    },
+    {
+      "code": "600233",
+      "name": "圆通速递",
+      "score": 8.37717987998636,
+      "ref_close": 19.1
+    },
+    {
+      "code": "300570",
+      "name": "太辰光",
+      "score": 8.306655615283466,
+      "ref_close": 134.42
+    }
+  ],
+  "config": {
+    "hold": 3,
+    "top_n": 20,
+    "sell_at": "open",
+    "gate": "ma20",
+    "windows": {
+      "vol_ma": 5,
+      "to_window": 20,
+      "pos_window": 120
+    },
+    "weights": {
+      "theme_mom5": 1.0,
+      "theme_zt": 0.0,
+      "theme_rank": -0.5,
+      "theme_rs": 0.5,
+      "zt_premium": -0.5
+    },
+    "label": "原版配置"
+  },
+  "coverage": {
+    "loaded": 1600,
+    "expected": 1600,
+    "inactive_errors": {},
+    "vendors": [
+      "Tencent rich kline"
+    ],
+    "board_catalog_asof": "2026-11-27"
+  },
+  "live_patch": "causal turnover expanding bounds; constant premium contributes zero; no stale-date fallback"
 }

@@ -1,8 +1,159 @@
 {
   "strategy": "champion",
-  "status": "data_error",
+  "label": "冠军配置",
+  "status": "ok",
   "asof": "2026-12-04",
   "exec_day": "2026-12-07",
-  "error": "stock coverage 895/1600",
-  "picks": []
+  "gate_on": false,
+  "picks": [
+    {
+      "code": "000158",
+      "name": "常山北明",
+      "score": 15.343389146353356,
+      "ref_close": 24.19
+    },
+    {
+      "code": "002432",
+      "name": "九安医疗",
+      "score": 14.063908091082965,
+      "ref_close": 51.13
+    },
+    {
+      "code": "000066",
+      "name": "中国长城",
+      "score": 12.998383692362383,
+      "ref_close": 14.17
+    },
+    {
+      "code": "301638",
+      "name": "南网数字",
+      "score": 12.72221773002223,
+      "ref_close": 18.98
+    },
+    {
+      "code": "600410",
+      "name": "华胜天成",
+      "score": 12.18575452688908,
+      "ref_close": 27.5
+    },
+    {
+      "code": "688385",
+      "name": "复旦微电",
+      "score": 11.351206705083168,
+      "ref_close": 49.48
+    },
+    {
+      "code": "600570",
+      "name": "恒生电子",
+      "score": 11.300576720053574,
+      "ref_close": 21.48
+    },
+    {
+      "code": "600839",
+      "name": "四川长虹",
+      "score": 10.520375507476675,
+      "ref_close": 8.6
+    },
+    {
+      "code": "002065",
+      "name": "东华软件",
+      "score": 10.477007433323092,
+      "ref_close": 7.35
+    },
+    {
+      "code": "300570",
+      "name": "太辰光",
+      "score": 10.454643625785245,
+      "ref_close": 134.42
+    },
+    {
+      "code": "688122",
+      "name": "西部超导",
+      "score": 10.2628528593277,
+      "ref_close": 45.85
+    },
+    {
+      "code": "603501",
+      "name": "豪威集团",
+      "score": 10.118056394659687,
+      "ref_close": 85.92
+    },
+    {
+      "code": "600895",
+      "name": "张江高科",
+      "score": 9.960475191742178,
+      "ref_close": 31.42
+    },
+    {
+      "code": "688027",
+      "name": "国盾量子",
+      "score": 9.846210916976457,
+      "ref_close": 435.5
+    },
+    {
+      "code": "002049",
+      "name": "紫光国微",
+      "score": 9.620707319944103,
+      "ref_close": 53.65
+    },
+    {
+      "code": "688303",
+      "name": "大全能源",
+      "score": 8.629923788243703,
+      "ref_close": 17.5
+    },
+    {
+      "code": "301717",
+      "name": "超纯应材",
+      "score": 8.488252788555691,
+      "ref_close": 303.2
+    },
+    {
+      "code": "601360",
+      "name": "三六零",
+      "score": 8.029344760383813,
+      "ref_close": 8.37
+    },
+    {
+      "code": "300475",
+      "name": "香农芯创",
+      "score": 7.893696641762762,
+      "ref_close": 101.4
+    },
+    {
+      "code": "600995",
+      "name": "南网储能",
+      "score": 7.5561975292424215,
+      "ref_close": 11.18
+    }
+  ],
+  "config": {
+    "hold": 3,
+    "top_n": 20,
+    "sell_at": "close",
+    "gate": "ma120",
+    "windows": {
+      "vol_ma": 10,
+      "to_window": 40,
+      "pos_window": 120
+    },
+    "weights": {
+      "theme_mom5": -0.5,
+      "theme_zt": -0.5,
+      "theme_rank": -0.5,
+      "theme_rs": 2.0,
+      "zt_premium": -0.5
+    },
+    "label": "冠军配置"
+  },
+  "coverage": {
+    "loaded": 1600,
+    "expected": 1600,
+    "inactive_errors": {},
+    "vendors": [
+      "Tencent rich kline"
+    ],
+    "board_catalog_asof": "2026-11-27"
+  },
+  "live_patch": "causal turnover expanding bounds; constant premium contributes zero; no stale-date fallback"
 }
