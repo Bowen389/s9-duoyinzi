@@ -1,0 +1,564 @@
+{
+  "asof": "2026-12-04",
+  "generated_at": "2026-12-04 17:02:01.795518+08:00",
+  "start": "2026-11-06",
+  "strategies": {
+    "champion": {
+      "strategy": "champion",
+      "status": "data_error",
+      "asof": "2026-12-04",
+      "exec_day": "2026-12-07",
+      "error": "stock coverage 895/1600",
+      "picks": []
+    },
+    "balanced": {
+      "strategy": "balanced",
+      "status": "data_error",
+      "asof": "2026-12-04",
+      "exec_day": "2026-12-07",
+      "error": "stock coverage 895/1600",
+      "picks": []
+    },
+    "runner": {
+      "strategy": "runner",
+      "status": "data_error",
+      "asof": "2026-12-04",
+      "exec_day": "2026-12-07",
+      "error": "stock coverage 895/1600",
+      "picks": []
+    },
+    "original": {
+      "strategy": "original",
+      "status": "data_error",
+      "asof": "2026-12-04",
+      "exec_day": "2026-12-07",
+      "error": "stock coverage 895/1600",
+      "picks": []
+    },
+    "wild": {
+      "strategy": "wild",
+      "status": "data_error",
+      "asof": "2026-12-04",
+      "exec_day": "2026-12-07",
+      "error": "stock coverage 895/1600",
+      "picks": []
+    },
+    "B0": {
+      "strategy": "B0",
+      "status": "data_error",
+      "asof": "2026-12-04",
+      "exec_day": "2026-12-07",
+      "error": "ETF history coverage 1550/1757 eligible records; 20 verified age-ineligible; unresolved ['159319', '159585', '159756', '159799', '512830', '516170', '517980', '526020', '560430', '159915']",
+      "picks": []
+    },
+    "K3": {
+      "strategy": "K3",
+      "status": "data_error",
+      "asof": "2026-12-04",
+      "exec_day": "2026-12-07",
+      "error": "ETF history coverage 1550/1757 eligible records; 20 verified age-ineligible; unresolved ['159319', '159585', '159756', '159799', '512830', '516170', '517980', '526020', '560430', '159915']",
+      "picks": []
+    },
+    "K5": {
+      "strategy": "K5",
+      "status": "data_error",
+      "asof": "2026-12-04",
+      "exec_day": "2026-12-07",
+      "error": "ETF history coverage 1550/1757 eligible records; 20 verified age-ineligible; unresolved ['159319', '159585', '159756', '159799', '512830', '516170', '517980', '526020', '560430', '159915']",
+      "picks": []
+    },
+    "DUAL55": {
+      "strategy": "DUAL55",
+      "status": "data_error",
+      "asof": "2026-12-04",
+      "exec_day": "2026-12-07",
+      "error": "ETF history coverage 1550/1757 eligible records; 20 verified age-ineligible; unresolved ['159319', '159585', '159756', '159799', '512830', '516170', '517980', '526020', '560430', '159915']",
+      "picks": []
+    }
+  },
+  "stock_hits": {},
+  "accounts": {
+    "champion": {
+      "cash": 200000.0,
+      "equity": 200000.0,
+      "positions": [],
+      "last_settled": "2026-12-04",
+      "return_pct": 0.0,
+      "corporate_review": []
+    },
+    "balanced": {
+      "cash": 166687.94286942497,
+      "equity": 203356.94286942497,
+      "positions": [
+        {
+          "code": "600410",
+          "qty": 100,
+          "entry": "2026-12-02",
+          "entry_px": 24.907305,
+          "cost": 2495.755407305,
+          "mark": 27.5,
+          "due": "2026-12-07",
+          "sell_at": "close"
+        },
+        {
+          "code": "000062",
+          "qty": 100,
+          "entry": "2026-12-02",
+          "entry_px": 21.99294,
+          "cost": 2204.31599294,
+          "mark": 26.67,
+          "due": "2026-12-07",
+          "sell_at": "close"
+        },
+        {
+          "code": "000002",
+          "qty": 700,
+          "entry": "2026-12-02",
+          "entry_px": 3.12468,
+          "cost": 2192.2978727600002,
+          "mark": 2.87,
+          "due": "2026-12-07",
+          "sell_at": "close"
+        },
+        {
+          "code": "601360",
+          "qty": 300,
+          "entry": "2026-12-02",
+          "entry_px": 7.8117,
+          "cost": 2348.5334351,
+          "mark": 8.37,
+          "due": "2026-12-07",
+          "sell_at": "close"
+        },
+        {
+          "code": "600410",
+          "qty": 100,
+          "entry": "2026-12-03",
+          "entry_px": 25.0375,
+          "cost": 2508.7750375,
+          "mark": 27.5,
+          "due": "2026-12-08",
+          "sell_at": "close"
+        },
+        {
+          "code": "000062",
+          "qty": 100,
+          "entry": "2026-12-03",
+          "entry_px": 23.705505000000002,
+          "cost": 2375.5742055050005,
+          "mark": 26.67,
+          "due": "2026-12-08",
+          "sell_at": "close"
+        },
+        {
+          "code": "002065",
+          "qty": 300,
+          "entry": "2026-12-03",
+          "entry_px": 6.89032,
+          "cost": 2072.11667096,
+          "mark": 7.35,
+          "due": "2026-12-08",
+          "sell_at": "close"
+        },
+        {
+          "code": "600839",
+          "qty": 300,
+          "entry": "2026-12-03",
+          "entry_px": 7.631430000000001,
+          "cost": 2294.45189429,
+          "mark": 8.6,
+          "due": "2026-12-08",
+          "sell_at": "close"
+        },
+        {
+          "code": "000951",
+          "qty": 100,
+          "entry": "2026-12-03",
+          "entry_px": 18.277375,
+          "cost": 1832.755777375,
+          "mark": 17.63,
+          "due": "2026-12-08",
+          "sell_at": "close"
+        },
+        {
+          "code": "600601",
+          "qty": 200,
+          "entry": "2026-12-03",
+          "entry_px": 10.015,
+          "cost": 2008.02003,
+          "mark": 9.34,
+          "due": "2026-12-08",
+          "sell_at": "close"
+        },
+        {
+          "code": "000158",
+          "qty": 100,
+          "entry": "2026-12-04",
+          "entry_px": 23.35498,
+          "cost": 2340.52135498,
+          "mark": 24.19,
+          "due": "2026-12-09",
+          "sell_at": "close"
+        },
+        {
+          "code": "002407",
+          "qty": 100,
+          "entry": "2026-12-04",
+          "entry_px": 23.76,
+          "cost": 2381.02376,
+          "mark": 21.37,
+          "due": "2026-12-09",
+          "sell_at": "close"
+        },
+        {
+          "code": "002065",
+          "qty": 300,
+          "entry": "2026-12-04",
+          "entry_px": 7.8,
+          "cost": 2345.0234,
+          "mark": 7.35,
+          "due": "2026-12-09",
+          "sell_at": "close"
+        },
+        {
+          "code": "002152",
+          "qty": 200,
+          "entry": "2026-12-04",
+          "entry_px": 9.6,
+          "cost": 1925.0192,
+          "mark": 9.33,
+          "due": "2026-12-09",
+          "sell_at": "close"
+        },
+        {
+          "code": "002265",
+          "qty": 100,
+          "entry": "2026-12-04",
+          "entry_px": 22.71402,
+          "cost": 2276.42471402,
+          "mark": 22.5,
+          "due": "2026-12-09",
+          "sell_at": "close"
+        },
+        {
+          "code": "600141",
+          "qty": 100,
+          "entry": "2026-12-04",
+          "entry_px": 21.382025000000002,
+          "cost": 2143.2238820250004,
+          "mark": 20.22,
+          "due": "2026-12-09",
+          "sell_at": "close"
+        }
+      ],
+      "last_settled": "2026-12-04",
+      "return_pct": 1.6784714347124918,
+      "corporate_review": []
+    },
+    "runner": {
+      "cash": 200000.0,
+      "equity": 200000.0,
+      "positions": [],
+      "last_settled": "2026-12-04",
+      "return_pct": 0.0,
+      "corporate_review": []
+    },
+    "original": {
+      "cash": 165553.22736962,
+      "equity": 202222.22736962,
+      "positions": [
+        {
+          "code": "600410",
+          "qty": 100,
+          "entry": "2026-12-02",
+          "entry_px": 24.907305,
+          "cost": 2495.755407305,
+          "mark": 27.5,
+          "due": "2026-12-07",
+          "sell_at": "open"
+        },
+        {
+          "code": "000062",
+          "qty": 100,
+          "entry": "2026-12-02",
+          "entry_px": 21.99294,
+          "cost": 2204.31599294,
+          "mark": 26.67,
+          "due": "2026-12-07",
+          "sell_at": "open"
+        },
+        {
+          "code": "000002",
+          "qty": 700,
+          "entry": "2026-12-02",
+          "entry_px": 3.12468,
+          "cost": 2192.2978727600002,
+          "mark": 2.87,
+          "due": "2026-12-07",
+          "sell_at": "open"
+        },
+        {
+          "code": "601360",
+          "qty": 300,
+          "entry": "2026-12-02",
+          "entry_px": 7.8117,
+          "cost": 2348.5334351,
+          "mark": 8.37,
+          "due": "2026-12-07",
+          "sell_at": "open"
+        },
+        {
+          "code": "600410",
+          "qty": 100,
+          "entry": "2026-12-03",
+          "entry_px": 25.0375,
+          "cost": 2508.7750375,
+          "mark": 27.5,
+          "due": "2026-12-08",
+          "sell_at": "open"
+        },
+        {
+          "code": "000062",
+          "qty": 100,
+          "entry": "2026-12-03",
+          "entry_px": 23.705505000000002,
+          "cost": 2375.5742055050005,
+          "mark": 26.67,
+          "due": "2026-12-08",
+          "sell_at": "open"
+        },
+        {
+          "code": "002065",
+          "qty": 300,
+          "entry": "2026-12-03",
+          "entry_px": 6.89032,
+          "cost": 2072.11667096,
+          "mark": 7.35,
+          "due": "2026-12-08",
+          "sell_at": "open"
+        },
+        {
+          "code": "600839",
+          "qty": 300,
+          "entry": "2026-12-03",
+          "entry_px": 7.631430000000001,
+          "cost": 2294.45189429,
+          "mark": 8.6,
+          "due": "2026-12-08",
+          "sell_at": "open"
+        },
+        {
+          "code": "000951",
+          "qty": 100,
+          "entry": "2026-12-03",
+          "entry_px": 18.277375,
+          "cost": 1832.755777375,
+          "mark": 17.63,
+          "due": "2026-12-08",
+          "sell_at": "open"
+        },
+        {
+          "code": "600601",
+          "qty": 200,
+          "entry": "2026-12-03",
+          "entry_px": 10.015,
+          "cost": 2008.02003,
+          "mark": 9.34,
+          "due": "2026-12-08",
+          "sell_at": "open"
+        },
+        {
+          "code": "000158",
+          "qty": 100,
+          "entry": "2026-12-04",
+          "entry_px": 23.35498,
+          "cost": 2340.52135498,
+          "mark": 24.19,
+          "due": "2026-12-09",
+          "sell_at": "open"
+        },
+        {
+          "code": "002407",
+          "qty": 100,
+          "entry": "2026-12-04",
+          "entry_px": 23.76,
+          "cost": 2381.02376,
+          "mark": 21.37,
+          "due": "2026-12-09",
+          "sell_at": "open"
+        },
+        {
+          "code": "002065",
+          "qty": 300,
+          "entry": "2026-12-04",
+          "entry_px": 7.8,
+          "cost": 2345.0234,
+          "mark": 7.35,
+          "due": "2026-12-09",
+          "sell_at": "open"
+        },
+        {
+          "code": "002152",
+          "qty": 200,
+          "entry": "2026-12-04",
+          "entry_px": 9.6,
+          "cost": 1925.0192,
+          "mark": 9.33,
+          "due": "2026-12-09",
+          "sell_at": "open"
+        },
+        {
+          "code": "002265",
+          "qty": 100,
+          "entry": "2026-12-04",
+          "entry_px": 22.71402,
+          "cost": 2276.42471402,
+          "mark": 22.5,
+          "due": "2026-12-09",
+          "sell_at": "open"
+        },
+        {
+          "code": "600141",
+          "qty": 100,
+          "entry": "2026-12-04",
+          "entry_px": 21.382025000000002,
+          "cost": 2143.2238820250004,
+          "mark": 20.22,
+          "due": "2026-12-09",
+          "sell_at": "open"
+        }
+      ],
+      "last_settled": "2026-12-04",
+      "return_pct": 1.1111136848100056,
+      "corporate_review": []
+    },
+    "wild": {
+      "cash": 200000.0,
+      "equity": 200000.0,
+      "positions": [],
+      "last_settled": "2026-12-04",
+      "return_pct": 0.0,
+      "corporate_review": []
+    },
+    "B0": {
+      "cash": 19382.825128503988,
+      "equity": 189548.825128504,
+      "positions": [
+        {
+          "code": "511260",
+          "qty": 600,
+          "entry": "2026-11-06",
+          "entry_px": 135.9851916,
+          "cost": 81599.27407149601,
+          "mark": 136.288,
+          "due": null,
+          "sell_at": null
+        },
+        {
+          "code": "518880",
+          "qty": 11900,
+          "entry": "2026-11-06",
+          "entry_px": 8.32,
+          "cost": 99017.9008,
+          "mark": 7.428,
+          "due": null,
+          "sell_at": null
+        }
+      ],
+      "last_settled": "2026-12-04",
+      "return_pct": -5.225587435748002,
+      "corporate_review": []
+    },
+    "K3": {
+      "cash": 21532.572845091985,
+      "equity": 200192.572845092,
+      "positions": [
+        {
+          "code": "511260",
+          "qty": 1300,
+          "entry": "2026-11-06",
+          "entry_px": 135.9851916,
+          "cost": 176798.42715490801,
+          "mark": 136.288,
+          "due": null,
+          "sell_at": null
+        },
+        {
+          "code": "518880",
+          "qty": 200,
+          "entry": "2026-11-06",
+          "entry_px": 8.32,
+          "cost": 1669.0,
+          "mark": 7.428,
+          "due": null,
+          "sell_at": null
+        }
+      ],
+      "last_settled": "2026-12-04",
+      "return_pct": 0.09628642254599917,
+      "corporate_review": []
+    },
+    "K5": {
+      "cash": 19382.825128503988,
+      "equity": 189548.825128504,
+      "positions": [
+        {
+          "code": "511260",
+          "qty": 600,
+          "entry": "2026-11-06",
+          "entry_px": 135.9851916,
+          "cost": 81599.27407149601,
+          "mark": 136.288,
+          "due": null,
+          "sell_at": null
+        },
+        {
+          "code": "518880",
+          "qty": 11900,
+          "entry": "2026-11-06",
+          "entry_px": 8.32,
+          "cost": 99017.9008,
+          "mark": 7.428,
+          "due": null,
+          "sell_at": null
+        }
+      ],
+      "last_settled": "2026-12-04",
+      "return_pct": -5.225587435748002,
+      "corporate_review": []
+    },
+    "DUAL55": {
+      "cash": 4979.581600000003,
+      "equity": 30034.581600000005,
+      "positions": [
+        {
+          "code": "511260",
+          "qty": 100,
+          "entry": "2026-11-12",
+          "entry_px": 135.947184,
+          "cost": 13599.7184,
+          "mark": 136.288,
+          "due": null,
+          "sell_at": null
+        },
+        {
+          "code": "511360",
+          "qty": 100,
+          "entry": "2026-11-12",
+          "entry_px": 114.157,
+          "cost": 11420.699999999999,
+          "mark": 114.262,
+          "due": null,
+          "sell_at": null
+        }
+      ],
+      "last_settled": "2026-12-04",
+      "return_pct": 0.1152720000000107,
+      "corporate_review": []
+    }
+  },
+  "errors": {
+    "stock": "stock coverage 895/1600",
+    "etf": "ETF history coverage 1550/1757 eligible records; 20 verified age-ineligible; unresolved ['159319', '159585', '159756', '159799', '512830', '516170', '517980', '526020', '560430', '159915']"
+  }
+}

@@ -10,7 +10,7 @@
       "entry": "2026-11-06",
       "entry_px": 135.9851916,
       "cost": 176798.42715490801,
-      "mark": 136.322,
+      "mark": 136.288,
       "due": null,
       "sell_at": null
     },
@@ -20,12 +20,12 @@
       "entry": "2026-11-06",
       "entry_px": 8.32,
       "cost": 1669.0,
-      "mark": 7.499,
+      "mark": 7.428,
       "due": null,
       "sell_at": null
     }
   ],
-  "last_settled": "2026-12-03",
+  "last_settled": "2026-12-04",
   "trades": [
     {
       "date": "2026-11-06",
@@ -206,6 +206,14 @@
       "cash": 21532.572845091985,
       "equity": 200250.97284509198,
       "return_pct": 0.12548642254599507,
+      "positions": 2,
+      "valuation_review": false
+    },
+    {
+      "date": "2026-12-04",
+      "cash": 21532.572845091985,
+      "equity": 200192.572845092,
+      "return_pct": 0.09628642254599917,
       "positions": 2,
       "valuation_review": false
     }

@@ -1,0 +1,8 @@
+{
+  "strategy": "champion",
+  "status": "data_error",
+  "asof": "2026-12-04",
+  "exec_day": "2026-12-07",
+  "error": "stock coverage 895/1600",
+  "picks": []
+}
