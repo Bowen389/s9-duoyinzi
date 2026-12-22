@@ -1,7 +1,7 @@
 {
   "purpose": "S9 independent post-close recovery",
   "market_date": "2026-12-22",
-  "requested_at": "2026-12-22T17:40:14+08:00",
+  "requested_at": "2026-12-22T18:43:28+08:00",
   "missing_strategies": [
     "champion",
     "balanced",
@@ -12,5 +12,5 @@
     "K3",
     "K5"
   ],
-  "reason": "Today's report and all eight signals are absent; all eight accounts remain last_settled 2026-12-04. The prior recovery run 51012363290 created at 16:36 Beijing failed at Settle and scan all accounts. No queued or in-progress main daily.yml scan exists after today's 15:10 Beijing. Recover only unfinished current-session stock/etf families."
+  "reason": "Today's report and all eight signals are absent; all eight accounts remain last_settled 2026-12-04. The prior recovery run 51024714411 created at 17:40 Beijing failed at Settle and scan all accounts. No queued or in-progress main daily.yml scan exists after today's 15:10 Beijing. Recover only unfinished current-session stock/etf families."
 }
